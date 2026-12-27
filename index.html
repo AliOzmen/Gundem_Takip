@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Gündem günlük özet</title>
+<meta name="description" content="Yapay zekâ, teknoloji, bilim, uzay, mühendislik ve programlamadan her sabah iki dilli, kaynak linkli özet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6330c9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png">
+<link rel="apple-touch-icon" href="icons/192.png">
+<style>
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131316);--ink:light-dark(#17171a,#f3f2ef);--dim:light-dark(#5d5d66,#a9a8b0);--line:light-dark(#e3e2de,#303036);--soft:light-dark(#f3f2ee,#1f1f24);
+--ai:#6330c9;--space:#1d2350;--tech:#1f57e0;--science:#b3225c;--code:#0b6b68;--eng:#b8450c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
+a{color:inherit}
+:focus-visible{outline:3px solid #1f57e0;outline-offset:2px}
+h1,h2,h3,p{margin:0;text-wrap:pretty}
+main{max-width:680px;margin:auto;padding:0 16px 104px}
+.top{padding:22px 0 14px}
+.top h1{font-size:34px;line-height:1.05;font-weight:800;letter-spacing:-.02em}
+.top p{color:var(--dim);margin-top:6px;font-size:15px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);transition:width .25s}
+.art svg{display:block;width:100%;height:100%}
+.ai{--c:var(--ai)}.space{--c:var(--space)}.tech{--c:var(--tech)}.science{--c:var(--science)}.code{--c:var(--code)}.eng{--c:var(--eng)}
+.lead{background:var(--c);color:#fff;margin:0 -16px;}
+.lead .pic{position:relative;height:clamp(290px,46vh,420px);overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.lead .pic::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,var(--c))}
+.lead .in{position:relative;margin-top:-84px}
+.cap{font-size:13px;opacity:.85;padding:0 16px 16px}.cap a{color:inherit}
+.det .cap{padding:8px 0 0;font-size:13px;color:var(--dim);opacity:1}
+.day{display:flex;align-items:center;gap:4px}.day h1{margin-right:auto}
+.day button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:var(--soft)}.day button:disabled{opacity:.35;cursor:default}
+.day button:last-child svg{transform:scaleX(-1)}
+.sec{background:var(--c);color:#fff;margin:26px -16px 0;height:84px;display:grid;grid-template-columns:minmax(0,1fr) 170px;align-items:center;overflow:hidden}
+.sec h2{padding-left:16px;font-size:25px;font-weight:800;letter-spacing:-.015em;line-height:1.1}.sec small{display:block;font-size:14px;font-weight:400;letter-spacing:0;margin-top:3px}
+.sec .art{height:84px}
+.lead+.sec{margin-top:0;border-top:1px solid #ffffff40}
+.step{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.step h2{font-size:18px;display:flex;align-items:center;gap:9px;margin-right:auto}
+.step button{width:44px;height:44px;border-radius:50%;background:var(--soft);font-size:24px;line-height:1;display:grid;place-items:center;font-weight:500}.step button:disabled{opacity:.35}
+.step b{width:26px;text-align:center;font-size:20px}
+.kur{display:flex;align-items:center;gap:12px;background:var(--soft);border-radius:14px;padding:6px 6px 6px 16px;margin:0 0 14px;font-size:15px}.kur button{margin-left:auto;min-height:44px;padding:0 16px;border-radius:11px;background:var(--ai);color:#fff;font-weight:700;flex:none}
+.warn{background:var(--soft);border-radius:14px;padding:12px 16px;margin-bottom:14px;font-size:15px}
+.lead .in{padding:0 16px 8px}
+.story{border-bottom:1px solid var(--line);padding:20px 0 8px}
+.open{display:block;width:100%}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 84px;gap:14px;align-items:start}
+.row .art{width:84px;height:84px;border-radius:14px;overflow:hidden;background:var(--c)}
+.meta{font-size:14px;color:var(--dim);display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.meta b{color:var(--ink);font-weight:700}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.story h2{font-size:20px;line-height:1.2;font-weight:700;margin-top:5px;letter-spacing:-.01em}
+.lead h2{font-size:27px;line-height:1.1;font-weight:800;margin-top:6px;letter-spacing:-.015em}
+.lead .meta,.lead .meta b{color:#fff}.lead .dot{background:#fff}
+.s{margin-top:8px}
+.tr{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.lead .tr{border-color:#ffffff66}
+.tr h3{font-size:17px;line-height:1.25;font-weight:700}
+.tr p{margin-top:4px}
+.read h2,.read h3{font-weight:500}
+.act{display:flex;gap:4px;align-items:center;margin-top:8px}
+.act a,.act button{min-height:44px;display:inline-flex;align-items:center;gap:7px;font-size:15px;font-weight:700;padding:0 10px}
+.act>*{flex:none}.act>:first-child{flex:0 1 auto;line-height:1.2;padding-left:0;margin-right:auto;text-underline-offset:4px}
+svg.ic{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.on svg.ic.bm{fill:currentColor}
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);z-index:5}
+nav div{max-width:680px;margin:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav a{display:grid;justify-items:center;gap:3px;padding:9px 0 11px;font-size:13px;color:var(--dim);text-decoration:none}
+nav a[aria-current]{color:var(--ink);font-weight:700}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:2px 16px 12px;scrollbar-width:none}
+.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;background:var(--soft);font-weight:500}
+.chips [aria-pressed=true]{background:var(--c,var(--ink));color:#fff;font-weight:700}
+.chips .all[aria-pressed=true]{color:var(--bg)}
+input[type=search]{width:100%;height:50px;border-radius:14px;border:2px solid var(--line);background:var(--bg);padding:0 16px;font-size:17px;margin-bottom:10px}
+.empty{padding:34px 0;color:var(--dim)}.empty b{display:block;color:var(--ink);font-size:20px;margin-bottom:4px}
+.pref{padding:16px 0;border-bottom:1px solid var(--line)}
+.pref h2{font-size:18px;display:flex;align-items:center;gap:9px}
+.pref h2 small{margin-left:auto;font-size:14px;font-weight:400;color:var(--dim)}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--soft);border-radius:14px;margin-top:10px;padding:4px}
+.seg button{min-height:44px;border-radius:11px;text-align:center;font-size:15px}
+.seg [aria-pressed=true]{background:var(--c);color:#fff;font-weight:700}
+.hero{background:var(--c);margin:0 -16px;color:#fff;position:relative}
+.hero .pic{height:250px;overflow:hidden}
+#back{position:absolute;left:12px;top:12px;width:44px;height:44px;border-radius:50%;background:#fff;color:#17171a;display:grid;place-items:center}
+.det .meta{margin-top:18px}
+.det h1{font-size:30px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-top:8px}
+.det h2{font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.det h3{font-size:16px;margin-top:18px}
+.det p{margin-top:5px;font-size:17px}
+.det section+section{margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;margin:24px 0;padding:18px 0;border-block:1px solid var(--line)}
+.nums b{display:block;font-size:27px;line-height:1.1;font-weight:800;color:light-dark(var(--c),var(--ink))}
+.nums span{display:block;font-size:14px;color:var(--dim);margin-top:3px}
+.src{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--c);color:#fff;border-radius:16px;padding:14px 18px;font-weight:700;text-decoration:none;margin-top:26px}
+.src small{display:block;font-weight:400;font-size:14px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.btn{min-height:48px;border-radius:14px;background:var(--soft);display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px;padding:0 10px}
+.wide{width:100%;margin-top:10px}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:480px;margin:auto;background:var(--ink);color:var(--bg);border-radius:14px;padding:6px 8px 6px 16px;display:flex;align-items:center;gap:12px;min-height:52px;z-index:9;font-size:15px}
+#toast[hidden]{display:none}
+#toast button{margin-left:auto;min-height:44px;padding:0 12px;font-weight:800;text-decoration:underline}
+.note{color:var(--dim);font-size:14px;padding:20px 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<main id="app"></main>
+<nav aria-label="Ana menü"><div id="nav"></div></nav>
+<div id="toast" role="status" hidden><span></span><button id="undo">Geri al</button></div>
+<script>
+{
+const T={ai:'Yapay Zekâ',tech:'Teknoloji',science:'Bilim',space:'Uzay',eng:'Mühendislik',code:'Programlama'};
+const BASE={ai:5,tech:2,science:2,space:2,eng:2,code:2},MAX=10;
+const W='https://commons.wikimedia.org/wiki/File:';
+// Fotoğraf arşivi: konu, açıklama, kaynak sayfa
+const P={
+'ai-sunucu':['ai tech','NOIRLab sunucu odası','NOIRLab/NSF/AURA, CC BY 4.0',W+'NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg'],
+'tek-sunucu':['tech ai','NOIRLab sunucu odası','NOIRLab/NSF/AURA, CC BY 4.0',W+'NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg'],
+'uzay-webb':['space science','Karina Bulutsusu, Webb teleskobu','NASA, ESA, CSA, STScI',W+'NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg'],
+'uzay-iss':['space eng','Uluslararası Uzay İstasyonu','NASA',W+'View_of_the_ISS_taken_during_Crew-2_flyaround_(ISS066-E-081311).jpg'],
+'kod-satir':['code ai','Ekranda kaynak kod','Markus Spiske, Unsplash',W+'Code_on_computer_monitor_(Unsplash).jpg'],
+'kod-ekran':['code','Ekranda kaynak kod','Sai Kiran Anagani, Unsplash',W+'CSS_code_on_a_screen_(Unsplash).jpg']};
+let days=[],di=0,saved={},state='load',kur=null;
+const e=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const safe=u=>/^https:\/\//.test(u)?e(u):'#';
+const host=u=>{try{return new URL(u).hostname.replace('www.','')}catch(x){return''}};
+const ok=s=>s&&T[s.t]&&s.id&&s.en&&s.tr;
+const stars=Array.from({length:34},(_,i)=>`<circle cx="${(i*97)%360}" cy="${(i*53)%200}" r="${i%5?0.9:1.7}" fill="#fff" opacity="${.4+(i%4)*.2}"/>`).join('');
+const A={
+ai:`<rect width="360" height="200" fill="#6330c9"/><g stroke="#c9b3ff" stroke-width="3">${[40,100,160].flatMap(a=>[20,73,127,180].map(b=>`<path d="M70 ${a}L180 ${b}"/>`)).join('')}${[20,73,127,180].flatMap(a=>[60,140].map(b=>`<path d="M180 ${a}L290 ${b}"/>`)).join('')}</g><g fill="#fff">${[40,100,160].map(y=>`<circle cx="70" cy="${y}" r="15"/>`).join('')}</g><g fill="#ffc94d">${[20,73,127,180].map(y=>`<circle cx="180" cy="${y}" r="15"/>`).join('')}</g><g fill="#ff7d9c"><circle cx="290" cy="60" r="19"/><circle cx="290" cy="140" r="19"/></g>`,
+space:`<rect width="360" height="200" fill="#1d2350"/>${stars}<path d="M150 214c-14-58 22-112 84-116 60-4 118 30 128 82l2 40z" fill="#c9b8a0"/><path d="M190 214c-6-40 40-74 100-78 40-2 68 16 74 44v40z" fill="#9b8a78"/><g fill="#7d6e60"><ellipse cx="236" cy="150" rx="19" ry="12"/><ellipse cx="292" cy="172" rx="25" ry="14"/><ellipse cx="196" cy="176" rx="10" ry="7"/></g><g fill="#dccdb6"><path d="M218 153a19 10 0 0 0 36 0 19 13 0 0 1-36 0M268 175a25 12 0 0 0 48 0 25 15 0 0 1-48 0"/></g><path d="M284 58c2-14 18-20 30-15 13 4 16 17 9 26-8 9-22 10-31 5-6-4-9-9-8-16z" fill="#c9b8a0"/><path d="M296 74c4-12 16-18 30-15 1 14-14 23-30 15z" fill="#8b7b6b"/><g transform="rotate(-14 100 84)"><path d="M28 72h50v24H28zM122 72h50v24h-50z" fill="#4f7df0"/><path d="M44 72v24M61 72v24M138 72v24M155 72v24M28 84h50M122 84h50" stroke="#1d2350" stroke-width="1.6"/><path d="M78 84h44" stroke="#fff" stroke-width="3"/><path d="M84 66h32v36H84z" fill="#f2c14e"/><path d="M103 66h13v36h-13z" fill="#c4922b"/><circle cx="97" cy="80" r="7" fill="#fff"/><circle cx="97" cy="80" r="3" fill="#1d2350"/></g>`,
+tech:`<rect width="360" height="200" fill="#1f57e0"/><circle cx="180" cy="104" r="120" fill="#2f68f2"/><path d="M40 84l-26-22M320 84l26-22" stroke="#0c1230" stroke-width="13" stroke-linecap="round"/><path d="M40 72q62-16 118 4 4 62-44 68-70 6-74-72zM320 72q-62-16-118 4-4 62 44 68 70 6 74-72z" fill="#8fd0ff" stroke="#0c1230" stroke-width="13" stroke-linejoin="round"/><path d="M158 88q22-14 44 0" stroke="#0c1230" stroke-width="12" fill="none"/><path d="M62 84l30-5-34 40zM222 86l30-7-28 38z" fill="#fff" opacity=".6"/><circle cx="46" cy="76" r="8" fill="#0c1230" stroke="#8fd0ff" stroke-width="3"/><circle cx="314" cy="76" r="7" fill="#fff"/><circle cx="314" cy="76" r="14" fill="#fff" opacity=".35"/>`,
+science:`<rect width="360" height="200" fill="#b3225c"/><path d="M34 212C20 130 74 34 178 22c96-8 160 78 150 190z" fill="#6d1238"/><path d="M62 212C54 142 100 60 180 50c76-6 124 68 118 162z" fill="#8c1a49"/><g transform="translate(180 116)"><g fill="#f7a8c0">${[0,120,240].map(r=>`<path transform="rotate(${r})" d="M0-8c-34-22-30-64 0-78 30 14 34 56 0 78z"/>`).join('')}</g><g fill="#ffd9e3">${[60,180,300].map(r=>`<path transform="rotate(${r})" d="M0-8c-20-16-20-42 0-56 20 14 20 40 0 56z"/>`).join('')}</g>${[0,60,120,180,240,300].map(r=>`<g transform="rotate(${r+30})"><path d="M0 0v-32" stroke="#6d1238" stroke-width="3"/><circle cy="-34" r="5" fill="#ffc94d"/></g>`).join('')}<circle r="12" fill="#ffc94d"/><path d="M0 0v-12M0 0l10 6M0 0l-10 6" stroke="#b3225c" stroke-width="2.5"/></g>`,
+code:`<rect width="360" height="200" fill="#0b6b68"/><path d="M52 62l-34 38 34 38M308 62l34 38-34 38" fill="none" stroke="#7fd6cb" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M116 38h128l38 46-102 98L78 84z" fill="#e0263c"/><path d="M116 38l24 46H78zM244 38l38 46h-62z" fill="#ff6a70"/><path d="M116 38h64l-40 46zM180 38h64l-24 46z" fill="#f2434f"/><path d="M180 38l40 46h-80z" fill="#ffa3a3"/><path d="M78 84h62l40 98z" fill="#c21a31"/><path d="M282 84h-62l-40 98z" fill="#96101f"/>`,
+eng:`<rect width="360" height="200" fill="#b8450c"/><g transform="translate(180 0)"><path d="M0 104l132 46L0 196l-132-46z" fill="#5e2003"/><path d="M0 84l132 46L0 176l-132-46z" fill="#ffc04a"/><path d="M-90 130L0 99l90 31M-60 130L0 109l60 21" fill="none" stroke="#b8450c" stroke-width="4"/><path d="M0 58l132 46L0 150l-132-46z" fill="#5a5f6b"/><path d="M-132 104L0 150l132-46v9L0 159l-132-46z" fill="#33363f"/><path d="M0 12l132 46L0 104 -132 58z" fill="#f3efe6"/><path d="M-132 58L0 104l132-46v9L0 113l-132-46z" fill="#c9bfae"/><g fill="#b8450c"><path d="M0 24l34 12L0 48-34 36z"/><path d="M-52 42l34 12-34 12-34-12zM52 42l34 12-34 12-34-12z"/><path d="M0 62l34 12L0 86-34 74z"/></g></g>`};
+const art=t=>`<div class="art" aria-hidden="true"><svg viewBox="0 0 360 200" preserveAspectRatio="xMidYMid slice">${A[t]}</svg></div>`;
+const I={sun:'<path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/><circle cx="12" cy="12" r="4"/>',grid:'<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>',bm:'<path d="M6 3h12v18l-6-5-6 5z"/>',find:'<circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/>',tune:'<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/>',out:'<path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/>',back:'<path d="M15 5l-7 7 7 7"/>',copy:'<path d="M9 9h11v11H9zM5 15H4V4h11v1"/>'};
+const ic=(n)=>`<svg class="ic ${n}" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
+const KEY='gundem-site';
+let st={read:[],n:{...BASE},q:'',tp:'all',saved:{}};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');st={...st,...o,n:{...BASE,...o.n}}}catch(x){}
+saved=st.saved||{};
+const keep=()=>{st.read=st.read.slice(-400);st.saved=saved;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(x){}};
+const $=q=>document.querySelector(q),app=$('#app');
+const all=()=>{const m=new Map();for(const s of[...days.flatMap(d=>d.stories||[]),...Object.values(saved)])if(ok(s)&&!m.has(s.id))m.set(s.id,s);return[...m.values()]};
+const by=id=>all().find(s=>s.id===id);
+const list=()=>(days[di]?.stories||[]).filter(ok);
+// Her konudan ayarlanan sayıda haber; günün ilk haberi en üstte
+const today=()=>{const k={};return list().filter(s=>(k[s.t]=(k[s.t]||0)+1)<=(st.n[s.t]??0))};
+const words=s=>[s.en.t,s.en.s,s.tr.t,s.tr.s].join(' ').split(/\s+/).length;
+const MON='Oca Şub Mar Nis May Haz Tem Ağu Eyl Eki Kas Ara'.split(' ');
+const sd=x=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(x||'');return m?+m[3]+' '+MON[m[2]-1]:''};
+const ld=x=>{const[y,m,d]=x.split('-').map(Number),o=new Date(y,m-1,d);return[o.toLocaleDateString('tr',{day:'numeric',month:'long'}),o.toLocaleDateString('tr',{weekday:'long'})]};
+const now=()=>{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()),h=+new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Istanbul',hour:'2-digit',hourCycle:'h23'}).format(new Date());return{p,h}};
+const photo=s=>{const ks=Object.keys(P).filter(k=>P[k][0].split(' ').includes(s.t)),n=[...(days[di]?.date||s.id)].reduce((a,c)=>(a*31+c.charCodeAt(0))%9973,0);return ks[n%ks.length]};
+const pic=s=>`<div class="pic"><img src="img/${photo(s)}.webp" alt="${P[photo(s)][1]}"></div>`;
+const cap=s=>{const p=P[photo(s)];return`<p class="cap">Temsili görsel: ${p[1]}. <a href="${p[3]}" target="_blank" rel="noopener">${p[2]}</a></p>`};
+const link=(s,b)=>`<a href="${safe(s.url)}" target="_blank" rel="noopener">${b}</a>`;
+const saveBtn=(s,c='')=>{const o=!!saved[s.id];return`<button class="${c} ${o?'on':''}" data-save="${e(s.id)}" aria-pressed="${o}">${ic('bm')}${o?'Kaydedildi':'Kaydet'}</button>`};
+const body=s=>`<p class="s" lang="en">${e(s.en.s)}</p><div class="tr"><h3>${e(s.tr.t)}</h3><p>${e(s.tr.s)}</p></div>`;
+const meta=(s,t=1)=>`<div class="meta">${t?`<i class="dot"></i><b>${T[s.t]}</b>`:''}<span>${sd(s.d)}</span>${st.read.includes(s.id)?'<span>Okundu</span>':''}</div>`;
+const acts=s=>`<div class="act">${link(s,ic('out')+`<span>${e(s.src)}</span>`)}${saveBtn(s)}<button data-go="${e(s.id)}">Detay</button></div>`;
+const lead=s=>`<article class="lead ${s.t}">${pic(s)}<div class="in"><button class="open" data-go="${e(s.id)}">${meta(s)}<h2 lang="en">${e(s.en.t)}</h2>${body(s)}</button>${acts(s)}</div>${cap(s)}</article>`;
+const card=(s,a=1)=>`<article class="story ${s.t} ${st.read.includes(s.id)?'read':''}"><button class="open" data-go="${e(s.id)}">${a?`<div class="row"><div>${meta(s)}<h2 lang="en">${e(s.en.t)}</h2></div>${art(s.t)}</div>`:`${meta(s,0)}<h2 lang="en">${e(s.en.t)}</h2>`}${body(s)}</button>${acts(s)}</article>`;
+const group=(L,skip)=>Object.keys(T).map(t=>{const G=L.filter(s=>s.t===t),R=G.filter(s=>s!==skip);return R.length?`<div class="sec ${t}"><h2>${T[t]}<small>${G.length} haber</small></h2>${art(t)}</div>${R.map(s=>card(s,0)).join('')}`:''}).join('');
+const top=(h,p='')=>`<header class="top"><h1>${h}</h1>${p?`<p>${p}</p>`:''}</header>`;
+const blank=()=>state==='load'?'<div class="empty"><b>Yükleniyor</b>Günün özeti getiriliyor.</div>':state==='err'?'<div class="empty"><b>Özet yüklenemedi</b>İnternet bağlantını kontrol edip sayfayı yenile.</div>':'<div class="empty"><b>Henüz özet yok</b>İlk özet hazırlanınca burada görünür.</div>';
+const V={
+today(){const D=days[di];if(!D)return top('Bugün')+blank();const L=today(),r=L.filter(s=>st.read.includes(s.id)).length,n=now(),late=di===0&&D.date<n.p;
+ return `<header class="top"><div class="day"><h1>${ld(D.date)[0]}</h1><button data-day="1" aria-label="Önceki gün" ${di>=days.length-1?'disabled':''}>${ic('back')}</button><button data-day="-1" aria-label="Sonraki gün" ${di?'':'disabled'}>${ic('back')}</button></div><p>${ld(D.date)[1]}, ${L.length} haber, yaklaşık ${Math.max(1,Math.round(L.reduce((a,s)=>a+words(s),0)/200))} dakika.${r?` ${r} detay okundu.`:''}</p><div class="bar"><i style="width:${L.length?r/L.length*100:0}%"></i></div></header>${late?`<p class="warn">${n.h<7?'Bugünün özeti 07.00’de hazır olacak. Şimdilik son özeti görüyorsun.':'Bugünün özeti henüz gelmedi. Son hazırlanan özeti görüyorsun.'}</p>`:''}${kur?'<p class="kur">Ana ekrana ekle, internetsiz de oku.<button id="kur">Yükle</button></p>':''}${L.length?lead(L[0])+group(L,L[0])+'<p class="note">Bugünlük bu kadar. Yeni özet her sabah 07.00’de. Haberleri yapay zekâ seçip özetliyor, hata olabilir. Önemli bir bilgi için kaynağa bak.</p>':'<div class="empty"><b>Gösterilecek haber yok</b>İlgi ekranından konu sayılarını artırabilirsin.</div>'}`},
+topics(){const L=list().filter(s=>st.tp==='all'||s.t===st.tp);
+ return top('Konular',days[di]?sd(days[di].date)+' özetindeki tüm haberler, yedekler dahil.':'')+`<div class="chips"><button class="all" data-tp="all" aria-pressed="${st.tp==='all'}">Tümü</button>${Object.keys(T).map(t=>`<button class="${t}" data-tp="${t}" aria-pressed="${st.tp===t}">${T[t]}</button>`).join('')}</div>`+(L.length?group(L):days.length?'<div class="empty"><b>Bu konuda haber yok</b>Başka bir konu seç.</div>':blank())},
+saved(){const L=Object.values(saved).filter(ok).sort((a,b)=>(b.at||0)-(a.at||0));
+ return top('Kaydedilenler',L.length?L.length+' haber':'')+(L.map(s=>card(s)).join('')||'<div class="empty"><b>Henüz kayıt yok</b>Bir haberde Kaydet’e dokunduğunda burada görünür.</div>')},
+search(){return top('Ara',days.length>1?`Son ${days.length} günün haberleri ve kaydettiklerin.`:'')+`<input type="search" id="q" placeholder="İngilizce veya Türkçe ara" aria-label="Haberlerde ara" autocomplete="off"><div id="res"></div>`},
+interests(){const sum=Object.keys(T).reduce((a,t)=>a+st.n[t],0);
+ return top(`Günde ${sum} haber`,'Her konudan kaç haber istediğini seç. O gün bir konuda yeterli haber yoksa daha az görünür. Ayarların ve kayıtların yalnızca bu telefonda durur.')+Object.keys(T).map(t=>`<div class="step ${t}"><h2><i class="dot"></i>${T[t]}</h2><button data-n="${t}:-1" aria-label="${T[t]} azalt" ${st.n[t]<1?'disabled':''}>−</button><b>${st.n[t]}</b><button data-n="${t}:1" aria-label="${T[t]} artır" ${st.n[t]>=MAX?'disabled':''}>+</button></div>`).join('')+`<button class="btn wide" id="reset" style="margin-top:20px">Başlangıç ayarına dön (15 haber)</button>`}
+};
+const detail=s=>`<article class="det ${s.t}"><div class="hero">${pic(s)}<button class="back" id="back" aria-label="Geri">${ic('back')}</button></div>${cap(s)}
+<section lang="en">${meta(s)}<h1>${e(s.en.t)}</h1><h3>What happened</h3><p>${e(s.en.d)}</p><h3>Why it matters</h3><p>${e(s.en.w)}</p></section>
+<section><h2>${e(s.tr.t)}</h2><h3>Ne oldu</h3><p>${e(s.tr.d)}</p><h3>Neden önemli</h3><p>${e(s.tr.w)}</p></section>
+${s.n?.length?`<div class="nums">${s.n.map(x=>`<div><b>${e(x.v)}</b><span>${e(x.l)}</span></div>`).join('')}</div>`:''}
+<a class="src" href="${safe(s.url)}" target="_blank" rel="noopener"><span>Kaynağın tamamını oku<small>${e(s.src)}, ${e(host(s.url))}</small></span>${ic('out')}</a>
+<div class="two">${saveBtn(s,'btn')}<button class="btn" data-copy="${e(s.id)}">${ic('copy')}Linki kopyala</button><button class="btn" data-n="${s.t}:1:1">Daha çok göster</button><button class="btn" data-n="${s.t}:-1:1">Daha az göster</button></div></article>`;
+const low=x=>x.toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const find=()=>{const q=low(st.q.trim()),L=q?all().filter(s=>low([s.src,T[s.t],...Object.values(s.en),...Object.values(s.tr)].join(' ')).split(/[^\p{L}\p{N}.#+]+/u).join(' ').replace(/^/,' ').includes(' '+q)):[];
+ $('#res').innerHTML=!q?`<div class="chips">${['yapay zekâ','batarya','asteroit','Rust','çip'].map(x=>`<button data-q="${x}">${x}</button>`).join('')}</div>`:L.map(s=>card(s)).join('')||'<div class="empty"><b>Sonuç bulunamadı</b>Daha kısa bir kelime dene.</div>'};
+const N=[['today','Bugün','sun'],['topics','Konular','grid'],['saved','Kayıtlı','bm'],['search','Ara','find'],['interests','İlgi','tune']];
+let tab='today',inApp=false;const pos={};let cur='';
+const draw=()=>{const h=location.hash.slice(1),s=h.startsWith('s-')&&by(h.slice(2));
+ if(s){if(!st.read.includes(s.id)){st.read.push(s.id);keep()}app.innerHTML=detail(s)}
+ else if(h.startsWith('s-')&&state==='load')app.innerHTML=blank();
+ else{tab=V[h]?h:'today';app.innerHTML=V[tab]();if(tab==='search'){$('#q').value=st.q;find()}}
+ $('#nav').innerHTML=N.map(([k,l,i])=>`<a href="#${k}" ${k===tab?'aria-current="page"':''}>${ic(i)}${l}</a>`).join('')};
+const route=()=>{$('#toast').hidden=true;pos[cur]=lastY;cur=location.hash.slice(1)||'today';draw();scrollTo(0,cur.startsWith('s-')?0:pos[cur]||0)};
+let lastY=0;addEventListener('scroll',()=>{lastY=scrollY},{passive:true});
+const stay=()=>{const y=scrollY,f=document.activeElement?.id==='q';if(f){find();return}draw();scrollTo(0,y)};
+// Kayıtlar ve ayarlar yalnızca bu tarayıcıda durur
+const toggle=(s,on)=>{if(on)saved[s.id]={...s,at:s.at||Date.now()};else delete saved[s.id];keep()};
+const setN=n=>{st.n=n;keep()};
+let tm;const toast=(m,undo)=>{const t=$('#toast');t.firstChild.textContent=m;$('#undo').hidden=!undo;$('#undo').onclick=()=>{undo();keep();t.hidden=true;stay()};t.hidden=false;clearTimeout(tm);tm=setTimeout(()=>t.hidden=true,4500)};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.go){inApp=true;location.hash='s-'+d.go}
+ else if(b.id==='back'){if(inApp)history.back();else location.hash=tab}
+ else if(b.id==='kur'){const k=kur;kur=null;k.prompt();stay()}
+ else if(d.day){di=Math.min(days.length-1,Math.max(0,di+ +d.day));draw();scrollTo(0,0)}
+ else if(d.save){const s=by(d.save);if(!s)return;const o=!!saved[s.id];toggle(s,!o);stay();toast(o?'Kayıt kaldırıldı':'Kaydedildi',()=>toggle(s,o))}
+ else if(d.tp){st.tp=d.tp;keep();const x=$('.chips').scrollLeft;draw();$('.chips').scrollLeft=x}
+ else if(d.n){const[t,v,m]=d.n.split(':'),old=st.n,x=Math.min(MAX,Math.max(0,old[t]+ +v));setN({...old,[t]:x});if(m)toast(`${T[t]}: günde ${x} haber`,()=>setN(old));else stay()}
+ else if(b.id==='reset'){const old=st.n;setN({...BASE});stay();toast('Başlangıç ayarına dönüldü',()=>setN(old))}
+ else if(d.q){st.q=d.q;keep();$('#q').value=d.q;find()}
+ else if(d.copy){const u=by(d.copy).url;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast('Kaynak linki kopyalandı'),()=>toast('Kopyalanamadı. Kaynağı açıp oradan kopyalayabilirsin.'))}
+});
+document.addEventListener('input',e=>{if(e.target.id==='q'){st.q=e.target.value;keep();find()}});
+addEventListener('hashchange',route);cur=location.hash.slice(1)||'today';draw();
+const al=async p=>{const y=await fetch(p,{cache:'no-cache'});if(!y.ok)throw Error(y.status);
+ // İlk açılışta da çevrimdışı kopya kalsın
+ try{await(await caches.open('veri')).put(new URL(p,location.href.split('#')[0]).href,y.clone())}catch(x){}
+ return y.json()};
+const buda=async g=>{try{const c=await caches.open('veri');for(const k of await c.keys()){const m=/(\d{4}-\d\d-\d\d)\.json$/.exec(k.url);if(m&&!g.includes(m[1]))await c.delete(k)}}catch(x){}};
+const yukle=async()=>{
+ try{
+  const {days:g}=await al('data/index.json');
+  const R=await Promise.allSettled(g.filter(x=>/^\d{4}-\d\d-\d\d$/.test(x)).slice(0,7).map(x=>al(`data/${x}.json`)));
+  const Y=R.filter(x=>x.status==='fulfilled'&&Array.isArray(x.value?.stories)&&x.value.date).map(x=>x.value);
+  if(!Y.length&&g.length)throw Error('veri');
+  buda(g.slice(0,7));
+  const cd=days[di]?.date;if(JSON.stringify(Y)===JSON.stringify(days)&&state==='ok')return;
+  days=Y;di=di?Math.max(0,days.findIndex(x=>x.date===cd)):0;state='ok';stay()
+ }catch(x){if(!days.length){state='err';draw()}}
+};
+addEventListener('beforeinstallprompt',x=>{x.preventDefault();kur=x;if(tab==='today'&&!cur.startsWith('s-'))stay()});
+addEventListener('appinstalled',()=>{kur=null;stay()});
+// Uygulama yeniden öne gelince yeni özet var mı diye bak
+let son=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-son>6e5){son=Date.now();yukle()}});
+(async()=>{
+ try{await navigator.serviceWorker?.register('sw.js');await Promise.race([navigator.serviceWorker?.ready,new Promise(z=>setTimeout(z,1500))])}catch(x){}
+ await yukle();
+})();
+}
+</script></body></html>
