@@ -1,0 +1,578 @@
+{
+ "date": "2026-12-29",
+ "stories": [
+  {
+   "id": "20261229-china-ai-law",
+   "t": "ai",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
+   "d": "2026-12-28",
+   "en": {
+    "t": "China’s first national AI law reaches lawmakers",
+    "s": "The 81-article draft had its first reading on Monday. It sorts AI into levels and types, with special rules for what it calls “key AI”.",
+    "d": "The draft would create a national coordinating body and a safety risk system covering AI from development to use. It also sets legal liability for those who fail safety duties or cause serious harm. Until now China has regulated AI piecemeal, with separate rules for areas such as deepfakes and chatbots.",
+    "w": "It could become one of the world’s most influential AI rulebooks. The full text is not public, “key AI” is undefined and penalties are unknown. The research group NPC Observer expects it to pass by the end of 2027."
+   },
+   "tr": {
+    "t": "Çin’in ilk ulusal yapay zekâ yasası meclise geldi",
+    "s": "81 maddelik taslağın ilk görüşmesi pazartesi günü yapıldı. Taslak, yapay zekâyı düzeylere ve türlere ayırıyor, “kilit yapay zekâ” için özel kurallar getiriyor.",
+    "d": "Taslak, ulusal bir eşgüdüm kurumu ve yapay zekâyı geliştirmeden kullanıma kadar kapsayan bir güvenlik riski sistemi öngörüyor. Güvenlik yükümlülüklerini yerine getirmeyenlere veya ciddi zarara yol açanlara hukuki sorumluluk yüklüyor. Çin bugüne kadar yapay zekâyı deepfake ve sohbet botları gibi alanlara özel ayrı kurallarla düzenliyordu.",
+    "w": "Dünyanın en etkili yapay zekâ düzenlemelerinden biri olabilir. Tam metin henüz açıklanmadı; “kilit yapay zekâ”nın tanımı ve cezalar da belli değil. NPC Observer adlı izleme grubu, yasanın 2027 sonuna kadar geçmesini bekliyor."
+   },
+   "n": [
+    {
+     "v": "81",
+     "l": "taslaktaki madde"
+    }
+   ]
+  },
+  {
+   "id": "20261229-umber-finch",
+   "t": "ai",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "d": "2026-12-28",
+   "en": {
+    "t": "Anthropic removes a hidden device check from Claude Desktop",
+    "s": "The component, called Umber Finch, could gather details about a user’s computer. There was no setting to turn it off.",
+    "d": "In an offline test on a Windows PC, the code produced a report with 136 fields, including machine ID, antivirus status and open network ports. It also counted key presses for five seconds, but not which keys. Anthropic’s Addy Osmani said it ran on some accounts to catch account farms and resellers, and did not read chats.",
+    "w": "Critics called it spyware because users were not told. Anthropic has not said how many accounts were checked, what was collected or how long it was kept. The field list shows what the code could request, not what was actually sent."
+   },
+   "tr": {
+    "t": "Anthropic, Claude Desktop’taki gizli cihaz denetimini kaldırdı",
+    "s": "Umber Finch adlı bileşen, kullanıcının bilgisayarı hakkında ayrıntılı bilgi toplayabiliyordu. Kapatmak için bir ayar da yoktu.",
+    "d": "Bir Windows bilgisayarda çevrimdışı yapılan testte kod; makine kimliği, antivirüs durumu ve açık ağ portları dahil 136 alanlık bir rapor üretti. Beş saniye boyunca tuş vuruşlarını da saydı, ancak hangi tuşlara basıldığını kaydetmedi. Anthropic’ten Addy Osmani, denetimin sahte hesap ağlarını ve erişim satanları yakalamak için bazı hesaplarda çalıştığını, sohbetleri okumadığını söyledi.",
+    "w": "Kullanıcılara haber verilmediği için eleştirenler bunu casus yazılım olarak niteledi. Anthropic kaç hesabın denetlendiğini, hangi verilerin toplandığını ve ne kadar saklandığını açıklamadı. Alan listesi kodun isteyebileceklerini gösteriyor, gerçekte ne gönderildiğini değil."
+   },
+   "n": [
+    {
+     "v": "136",
+     "l": "test raporundaki alan"
+    }
+   ]
+  },
+  {
+   "id": "20261229-mistral",
+   "t": "ai",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "d": "2026-12-28",
+   "en": {
+    "t": "Mistral says an intruder reached customers’ AI coding sandboxes",
+    "s": "The early November breach affected a limited number of Vibe sandboxes, which may have held source code, uploaded files and session history.",
+    "d": "Only sandboxes created on 3 and 4 November and active during the attack were reachable. Mistral says it contained the access within hours, revoked stolen credentials and shut the sandboxes down. It cannot confirm what was in each one or what was copied.",
+    "w": "AI coding tools often hold code and passwords together, which makes them attractive targets. Affected customers should replace any credentials stored there. There is no public evidence of misuse so far, and the number of customers is not known."
+   },
+   "tr": {
+    "t": "Mistral: Saldırgan, müşterilerin yapay zekâ kodlama ortamlarına girdi",
+    "s": "Kasım başındaki sızma, sınırlı sayıda Vibe çalışma ortamını etkiledi. Bunlarda kaynak kodu, yüklenen dosyalar ve oturum geçmişi bulunabiliyor.",
+    "d": "Yalnızca 3 ve 4 Kasım’da oluşturulan ve saldırı sırasında açık olan ortamlara erişilebildi. Mistral, erişimi saatler içinde kestiğini, çalınan kimlik bilgilerini iptal ettiğini ve ortamları kapattığını söylüyor. Hangisinde ne bulunduğunu ve neyin kopyalandığını ise doğrulayamıyor.",
+    "w": "Yapay zekâ kodlama araçları kodu ve parolaları bir arada tuttuğu için cazip hedefler. Etkilenen müşterilerin buralarda saklanan kimlik bilgilerini yenilemesi gerekiyor. Şimdiye kadar kötüye kullanıma dair kamuya açık bir kanıt yok; etkilenen müşteri sayısı da bilinmiyor."
+   },
+   "n": [
+    {
+     "v": "3-4 Kas",
+     "l": "etkilenen ortamların tarihi"
+    }
+   ]
+  },
+  {
+   "id": "20261229-nvidia-frontier",
+   "t": "ai",
+   "src": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+   "d": "2026-12-27",
+   "en": {
+    "t": "Nvidia wants to build frontier AI models and rent out its hardware",
+    "s": "CEO Jensen Huang said on the No Priors podcast that Nvidia will be “a frontier AI model company” and will essentially rent its products instead of selling them.",
+    "d": "Nvidia would keep ownership of some hardware and monitor it for decades, through to disposal. It has already worked with Mistral on open-weight models released on 17 December, and has a proposed $12.93 billion deal to buy Hugging Face.",
+    "w": "The plan would put Nvidia in competition with its own biggest customers. Huang does not expect to overtake the leading general-purpose language models soon, and the report does not explain how renting would work."
+   },
+   "tr": {
+    "t": "Nvidia en gelişmiş modelleri geliştirmek, donanımını da kiralamak istiyor",
+    "s": "CEO Jensen Huang, No Priors podcast’inde Nvidia’nın “öncü bir yapay zekâ modeli şirketi” olacağını, ürünlerini satmak yerine esasen kiralayacağını söyledi.",
+    "d": "Nvidia bazı donanımların sahibi olarak kalacak ve onları hurdaya ayrılana kadar onlarca yıl izleyecek. Şirket, 17 Aralık’ta çıkan açık ağırlıklı modellerde Mistral ile çalışmıştı. Hugging Face’i 12,93 milyar dolara satın alma teklifi de sürüyor.",
+    "w": "Plan, Nvidia’yı en büyük müşterilerine rakip yapabilir. Huang, önde gelen genel amaçlı dil modellerini yakında geçmeyi beklemiyor. Kiralamanın nasıl işleyeceği haberde açıklanmıyor."
+   },
+   "n": [
+    {
+     "v": "12,9 milyar $",
+     "l": "Hugging Face anlaşması"
+    }
+   ]
+  },
+  {
+   "id": "20261229-senior-swe",
+   "t": "ai",
+   "src": "The Decoder",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "d": "2026-12-28",
+   "en": {
+    "t": "Vague instructions hold AI coding agents back, benchmark finds",
+    "s": "Senior SWE-bench gives agents short task descriptions, closer to how people really ask. The best model solved 60.7% of tasks correctly.",
+    "d": "The test covers 18 models and 95 tasks, and scores both correctness and code quality. Adding design and diagnosis hints raised correctness by 24.6 points on average, but quality by only 2.3. When both had to be right, the top score was 34.6%.",
+    "w": "A more detailed request may help more than a stronger reasoning setting, which added 11.6 points on average. Code quality was judged by other AI models, which may share biases, although engineers cross-checked 119 changes."
+   },
+   "tr": {
+    "t": "Belirsiz istekler yapay zekâ kodlama ajanlarını yavaşlatıyor",
+    "s": "Senior SWE-bench, ajanlara insanların gerçekte yazdığına yakın, kısa görev tanımları veriyor. En iyi model görevlerin %60,7’sini doğru çözdü.",
+    "d": "Test 18 modeli ve 95 görevi kapsıyor; hem doğruluğu hem kod kalitesini puanlıyor. Tasarım ve teşhis ipuçları eklemek doğruluğu ortalama 24,6 puan artırdı, kaliteyi ise yalnızca 2,3 puan. İkisi birden arandığında en yüksek sonuç %34,6 oldu.",
+    "w": "İsteği daha ayrıntılı yazmak, ortalama 11,6 puan kazandıran yüksek akıl yürütme ayarından daha çok işe yarayabilir. Kaliteyi, benzer önyargılar taşıyabilecek başka yapay zekâ modelleri değerlendirdi; mühendisler de 119 değişikliği ayrıca inceledi."
+   },
+   "n": [
+    {
+     "v": "+24,6 puan",
+     "l": "ipuçlarının doğruluğa katkısı"
+    },
+    {
+     "v": "%34,6",
+     "l": "doğruluk ve kalite birlikte"
+    }
+   ]
+  },
+  {
+   "id": "20261229-ai-statistics",
+   "t": "ai",
+   "src": "The Decoder",
+   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "d": "2026-12-28",
+   "en": {
+    "t": "AI is changing which statistics scientists use",
+    "s": "A study of 1.4 million preprints links AI use to a sharp rise in certain methods. Use of one, the Holm correction, rose 11.7-fold on arXiv.",
+    "d": "In an experiment, AI agents checked statistical assumptions in 43.8% of cases, against 3% for human authors. Claims of preregistered study plans also surged on arXiv, but the share of plans the public can open fell from 73% in 2024 to 21%.",
+    "w": "Some practices are improving, yet science could drift towards the habits of a few commercial models. The study shows an association, not proof of cause, and AI use had to be inferred from traces."
+   },
+   "tr": {
+    "t": "Yapay zekâ, bilim insanlarının kullandığı istatistik yöntemlerini değiştiriyor",
+    "s": "1,4 milyon ön baskıyı inceleyen çalışma, yapay zekâ kullanımını bazı yöntemlerdeki hızlı artışla ilişkilendiriyor. Holm düzeltmesinin kullanımı arXiv’de 11,7 katına çıktı.",
+    "d": "Bir deneyde yapay zekâ ajanları istatistiksel varsayımları vakaların %43,8’inde denetledi; insan yazarlarda bu oran %3’tü. Araştırma planını önceden kaydettiğini belirten makaleler de arXiv’de hızla arttı. Ancak herkesin açabildiği planların payı 2024’teki %73’ten %21’e düştü.",
+    "w": "Bazı uygulamalar iyileşiyor, ama bilim birkaç ticari modelin alışkanlıklarına doğru kayabilir. Çalışma bir ilişki gösteriyor, nedeni kanıtlamıyor; yapay zekâ kullanımı da dolaylı izlerden çıkarıldı."
+   },
+   "n": [
+    {
+     "v": "1,4 milyon",
+     "l": "incelenen ön baskı"
+    },
+    {
+     "v": "%73 → %21",
+     "l": "erişilebilen planların payı"
+    }
+   ]
+  },
+  {
+   "id": "20261229-megaspeed",
+   "t": "tech",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+   "d": "2026-12-28",
+   "en": {
+    "t": "Singapore charges Megaspeed in Nvidia chip diversion case",
+    "s": "Police suspect the company conspired to divert 576 servers with Nvidia chips, worth about $161.8 million, to another hardware firm.",
+    "d": "Megaspeed faces two charges under a law on the proceeds of serious crime. Five people and seven companies have now been charged in Singapore. The US Justice Department is investigating Megaspeed as well.",
+    "w": "It is the first criminal case against Megaspeed anywhere, and a test of how export limits on AI chips are enforced. The charges are unproven. The company did not immediately comment, but has denied links to a man indicted in the US."
+   },
+   "tr": {
+    "t": "Singapur, Nvidia çiplerinin kaçırılması davasında Megaspeed’i suçladı",
+    "s": "Polis, şirketin yaklaşık 161,8 milyon dolar değerindeki 576 Nvidia çipli sunucuyu başka bir donanım firmasına aktarmak için iş birliği yaptığından şüpheleniyor.",
+    "d": "Megaspeed, ağır suçlardan elde edilen gelirlere ilişkin yasa kapsamında iki suçlamayla karşı karşıya. Singapur’da şimdiye kadar beş kişi ve yedi şirket suçlandı. ABD Adalet Bakanlığı da Megaspeed’i soruşturuyor.",
+    "w": "Bu, Megaspeed’e karşı açılan ilk ceza davası ve yapay zekâ çiplerine yönelik ihracat sınırlarının nasıl uygulandığını gösterecek. Suçlamalar henüz kanıtlanmadı. Şirket hemen yorum yapmadı, ancak ABD’de hakkında iddianame düzenlenen bir kişiyle bağını reddetmişti."
+   },
+   "n": [
+    {
+     "v": "576",
+     "l": "sunucu"
+    },
+    {
+     "v": "161,8 milyon $",
+     "l": "tahmini değer"
+    }
+   ]
+  },
+  {
+   "id": "20261229-starlink",
+   "t": "tech",
+   "src": "TU Wien",
+   "url": "https://www.tuwien.at/en/tu-wien/news/news-articles/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne",
+   "d": "2026-12-27",
+   "en": {
+    "t": "Two students took full control of a Starlink dish over the network",
+    "s": "The TU Wien pair presented the attack at the 40C3 hacker congress in Hamburg. Starlink had already fixed the flaw in March.",
+    "d": "An attacker only needed access to the local network the dish is connected to. Earlier attacks required opening up the hardware. The researchers reported the flaw privately, and Starlink paid a bug bounty and invited them to present to its engineers.",
+    "w": "The university calls it the first complete remote attack on the customer dish. It shows how responsible disclosure should work: the fix came within a day, nine months before the details went public."
+   },
+   "tr": {
+    "t": "İki öğrenci, Starlink antenini ağ üzerinden tamamen ele geçirdi",
+    "s": "TU Wien’den iki öğrenci saldırıyı Hamburg’daki 40C3 hacker kongresinde anlattı. Starlink açığı daha martta kapatmıştı.",
+    "d": "Saldırgan için antenin bağlı olduğu yerel ağa erişmek yeterliydi. Önceki saldırılarda donanımı fiziksel olarak açmak gerekiyordu. Araştırmacılar açığı şirkete özel olarak bildirdi; Starlink ödül verdi ve onları mühendislerine sunum yapmaya davet etti.",
+    "w": "Üniversiteye göre bu, kullanıcı antenine karşı uzaktan yapılan ilk eksiksiz saldırı. Sorumlu bildirimin nasıl işlemesi gerektiğini de gösteriyor: düzeltme bir gün içinde, ayrıntılar açıklanmadan dokuz ay önce geldi."
+   },
+   "n": [
+    {
+     "v": "1 gün içinde",
+     "l": "düzeltme süresi"
+    }
+   ]
+  },
+  {
+   "id": "20261229-euv",
+   "t": "tech",
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "d": "2026-12-22",
+   "en": {
+    "t": "Nvidia’s AI chips now use 6 to 9% of world EUV capacity",
+    "s": "The share was about 1% in 2023, Epoch AI estimates. EUV machines print the finest details on advanced chips.",
+    "d": "Exposures needed for Nvidia’s flagship AI chips grew from about 0.7 million in 2023 to about 13 million in 2026. High-bandwidth memory accounts for about 60% of that rise. World capacity roughly doubled over the period.",
+    "w": "AI is taking a growing slice of a scarce manufacturing resource, and memory is a big reason. These are estimates, and figures from the second quarter of 2026 on rely partly on sales forecasts."
+   },
+   "tr": {
+    "t": "Nvidia’nın yapay zekâ çipleri dünya EUV kapasitesinin %6-9’unu kullanıyor",
+    "s": "Epoch AI’ın tahminine göre bu pay 2023’te yaklaşık %1’di. EUV makineleri, gelişmiş çiplerin en ince ayrıntılarını basıyor.",
+    "d": "Nvidia’nın en gelişmiş yapay zekâ çipleri için gereken pozlama sayısı 2023’teki yaklaşık 0,7 milyondan 2026’da 13 milyona çıktı. Artışın yaklaşık %60’ı yüksek bant genişlikli bellekten geliyor. Aynı dönemde dünya kapasitesi kabaca ikiye katlandı.",
+    "w": "Yapay zekâ, kıt bir üretim kaynağından giderek daha büyük pay alıyor; bunda belleğin rolü büyük. Rakamlar tahmin; 2026’nın ikinci çeyreğinden sonrası kısmen satış öngörülerine dayanıyor."
+   },
+   "n": [
+    {
+     "v": "%1",
+     "l": "2023’teki pay"
+    },
+    {
+     "v": "%6-9",
+     "l": "2026’daki pay"
+    }
+   ]
+  },
+  {
+   "id": "20261229-denisovan",
+   "t": "science",
+   "src": "ScienceDaily / Chinese Academy of Sciences",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "d": "2026-12-28",
+   "en": {
+    "t": "Chinese cave yields what may be the first known Denisovan forearm bone",
+    "s": "Researchers identified five Denisovan fossils from Bianfu Cave in Yunnan, including skull and forearm fragments and two teeth.",
+    "d": "The team sorted through more than 60,000 bone fragments and used ancient proteins to identify the fossils. The layers they came from are roughly 134,000 to 167,000 years old. The study was published in Nature.",
+    "w": "Denisovans are known from very few remains, so each bone helps show what they looked like. The sample is small and mostly fragments, and ideas about how they lived remain tentative."
+   },
+   "tr": {
+    "t": "Çin’deki mağarada, bilinen ilk Denisova ön kol kemiği bulunmuş olabilir",
+    "s": "Araştırmacılar Yunnan’daki Bianfu Mağarası’ndan beş Denisova fosili tanımladı. Aralarında kafatası ve ön kol parçaları ile iki diş var.",
+    "d": "Ekip 60.000’den fazla kemik parçasını taradı ve fosilleri eski proteinler yardımıyla tanımladı. Çıktıkları katmanlar yaklaşık 134.000 ile 167.000 yıl öncesine ait. Çalışma Nature’da yayımlandı.",
+    "w": "Denisova insanından çok az kalıntı biliniyor; bu yüzden her kemik nasıl göründüklerini anlamaya yardım ediyor. Örneklem küçük ve çoğunlukla parçalardan oluşuyor; nasıl yaşadıklarına dair fikirler de henüz kesin değil."
+   },
+   "n": [
+    {
+     "v": "60.000+",
+     "l": "taranan kemik parçası"
+    },
+    {
+     "v": "5",
+     "l": "tanımlanan fosil"
+    }
+   ]
+  },
+  {
+   "id": "20261229-plant-diet",
+   "t": "science",
+   "src": "SciTechDaily / European Heart Journal",
+   "url": "https://scitechdaily.com/30-year-study-challenges-what-we-know-about-ultra-processed-foods/",
+   "d": "2026-12-27",
+   "en": {
+    "t": "Diet quality may matter more than processing alone, 30-year study suggests",
+    "s": "Among 203,275 US adults, healthy plant-based diets were linked to less heart disease and diabetes, even with many nutritious processed foods.",
+    "d": "Healthy plant-based eating went with a 14 to 18% lower risk of cardiovascular disease and a 33 to 34% lower risk of type 2 diabetes. Unhealthy plant-based diets raised both risks, whatever the level of processing.",
+    "w": "Foods such as whole-grain bread may not deserve the same warning as other ultra-processed products. The study is observational and relies on self-reported diets, so it cannot prove cause or clear processing of blame."
+   },
+   "tr": {
+    "t": "30 yıllık çalışma: Beslenmenin kalitesi, işlenmişlikten daha önemli olabilir",
+    "s": "203.275 ABD’li yetişkinde sağlıklı bitkisel beslenme, besleyici işlenmiş gıdalar çok tüketilse bile daha az kalp hastalığı ve diyabetle ilişkili çıktı.",
+    "d": "Sağlıklı bitkisel beslenenlerde kalp-damar hastalığı riski %14-18, tip 2 diyabet riski %33-34 daha düşüktü. Sağlıksız bitkisel beslenmede ise gıdalar ne kadar işlenmiş olursa olsun iki risk de daha yüksekti.",
+    "w": "Tam tahıllı ekmek gibi gıdalar, diğer ultra işlenmiş ürünlerle aynı uyarıyı hak etmeyebilir. Çalışma gözlemsel ve katılımcıların kendi beyanına dayanıyor; neden-sonuç kanıtlamıyor, işlemeyi de aklamıyor."
+   },
+   "n": [
+    {
+     "v": "203.275",
+     "l": "katılımcı"
+    },
+    {
+     "v": "%33-34",
+     "l": "tip 2 diyabet riski farkı"
+    }
+   ]
+  },
+  {
+   "id": "20261229-breast-blood",
+   "t": "science",
+   "src": "SciTechDaily / Weizmann Institute",
+   "url": "https://scitechdaily.com/hidden-cells-in-breast-tumors-could-predict-whether-cancer-will-return/",
+   "d": "2026-12-27",
+   "en": {
+    "t": "Blood test hints at which breast cancers will return",
+    "s": "The experimental test told patients whose cancer came back from those whose did not with 81% accuracy.",
+    "d": "Researchers led by the Weizmann Institute and the Hebrew University first mapped tumours from 12 women, finding a hidden group of aggressive cells. The blood test also detected small tumours confined to the breast with 95% accuracy. The study is in Nature.",
+    "w": "Breast cancer returns in 20 to 40% of cases after apparently successful treatment, so early warning would help. The groups studied were small, and the test’s value for screening the general population is not yet established."
+   },
+   "tr": {
+    "t": "Kan testi, hangi meme kanserlerinin geri döneceğine dair ipucu veriyor",
+    "s": "Deneysel test, kanseri tekrarlayan hastaları tekrarlamayanlardan %81 doğrulukla ayırdı.",
+    "d": "Weizmann Enstitüsü ve Kudüs İbrani Üniversitesi öncülüğündeki ekip, önce 12 kadının tümörlerini haritalayıp gizli bir saldırgan hücre grubu buldu. Kan testi, memeyle sınırlı küçük tümörleri de %95 doğrulukla saptadı. Çalışma Nature’da yayımlandı.",
+    "w": "Meme kanseri, başarılı görünen tedaviden sonra vakaların %20-40’ında geri dönüyor; bu yüzden erken uyarı önemli. İncelenen gruplar küçük ve testin genel nüfus taramasındaki değeri henüz kanıtlanmadı."
+   },
+   "n": [
+    {
+     "v": "%81",
+     "l": "tekrarlamayı ayırt etme"
+    },
+    {
+     "v": "%95",
+     "l": "küçük tümörleri saptama"
+    }
+   ]
+  },
+  {
+   "id": "20261229-artemis-pad",
+   "t": "space",
+   "src": "NASA",
+   "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+   "d": "2026-12-28",
+   "en": {
+    "t": "Artemis III rocket reaches the launch pad for a fuelling test",
+    "s": "The SLS arrived at Pad 39B around midnight Istanbul time after a crawl of about 10 hours.",
+    "d": "The vehicle is a “short stack”: the core stage and side boosters, without the upper stage. Teams will load supercold propellant and practise the countdown steps in the coming days. The test checks redesigned connectors on the liquid hydrogen line.",
+    "w": "This follows the rollout previewed in yesterday’s digest. Hydrogen leaked at these connectors during fuelling for Artemis I and II, so the test will show whether the redesign works. That result is still to come."
+   },
+   "tr": {
+    "t": "Artemis III roketi yakıt testi için fırlatma rampasına ulaştı",
+    "s": "SLS, yaklaşık 10 saatlik yolculuğun ardından Türkiye saatiyle gece yarısı sularında 39B rampasına vardı.",
+    "d": "Araçta ana kademe ve yan iticiler var, üst kademe takılı değil. Ekipler önümüzdeki günlerde aşırı soğuk yakıt dolduracak ve geri sayım adımlarını prova edecek. Test, sıvı hidrojen hattındaki yeniden tasarlanmış bağlantıları sınayacak.",
+    "w": "Dünkü özette bu yolculuğun başlayacağını yazmıştık. Artemis I ve II’nin yakıt dolumunda bu bağlantılardan hidrojen sızmıştı; test, yeni tasarımın işe yarayıp yaramadığını gösterecek. Sonuç henüz belli değil."
+   },
+   "n": [
+    {
+     "v": "10 saat",
+     "l": "rampaya yolculuk"
+    }
+   ]
+  },
+  {
+   "id": "20261229-desi-1917",
+   "t": "space",
+   "src": "SciTechDaily / IAC",
+   "url": "https://scitechdaily.com/ancient-star-with-bizarre-chemistry-defies-astronomers-expectations/",
+   "d": "2026-12-26",
+   "en": {
+    "t": "Ancient star’s strange chemistry puzzles astronomers",
+    "s": "DESI 1917 has less than a millionth of the Sun’s iron, yet unusually high strontium and barium. No other known star shows this mix.",
+    "d": "The star is about 14,000 light-years away. The DESI survey spotted it, and large telescopes in Chile and Spain followed up. Its composition suggests it may be more than 13 billion years old, although its exact age is unknown.",
+    "w": "It may preserve material from one of the first stars. Existing supernova models cannot explain its make-up. Unusual reactions in an early star or material from a companion are possible explanations, but neither is confirmed."
+   },
+   "tr": {
+    "t": "Çok yaşlı bir yıldızın tuhaf kimyası gökbilimcileri şaşırttı",
+    "s": "DESI 1917’deki demir, Güneş’tekinin milyonda birinden az; stronsiyum ve baryum ise alışılmadık derecede yüksek. Bu bileşim başka hiçbir yıldızda görülmedi.",
+    "d": "Yıldız yaklaşık 14.000 ışık yılı uzakta. Onu DESI taraması fark etti, Şili ve İspanya’daki büyük teleskoplar ayrıntılı inceledi. Bileşimi 13 milyar yıldan yaşlı olabileceğini düşündürüyor, ancak kesin yaşı bilinmiyor.",
+    "w": "İlk yıldızlardan birinin malzemesini saklıyor olabilir. Mevcut süpernova modelleri bu bileşimi açıklayamıyor. Erken bir yıldızdaki sıra dışı tepkimeler veya bir eş yıldızdan gelen madde olası açıklamalar, ama ikisi de doğrulanmadı."
+   },
+   "n": [
+    {
+     "v": "14.000 ışık yılı",
+     "l": "uzaklık"
+    }
+   ]
+  },
+  {
+   "id": "20261229-moon-supernova",
+   "t": "space",
+   "src": "ScienceDaily / University of Hawai‘i",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+   "d": "2026-12-27",
+   "en": {
+    "t": "The Moon’s soil may hold a 100-million-year record of exploding stars",
+    "s": "A new model suggests that meteorite impacts bury and preserve traces of nearby supernovae in lunar soil.",
+    "d": "Seabed deposits on Earth reach back only about 10 million years. The team tested its model against iron-60, a radioactive trace of supernovae, in Apollo samples. It also predicts where other rare isotopes should be buried. The study is in Physical Review Letters.",
+    "w": "Samples from future Artemis landings could reveal which stellar explosions happened near Earth. For now the long record is a prediction, not something that has been found."
+   },
+   "tr": {
+    "t": "Ay toprağı, patlayan yıldızların 100 milyon yıllık kaydını saklıyor olabilir",
+    "s": "Yeni bir model, göktaşı çarpmalarının yakındaki süpernovaların izlerini Ay toprağına gömüp koruduğunu öne sürüyor.",
+    "d": "Dünya’daki deniz tabanı kayıtları yalnızca yaklaşık 10 milyon yıl geriye gidiyor. Ekip modelini, süpernovaların radyoaktif izi olan demir-60 ile Apollo örneklerinde sınadı. Model, başka nadir izotopların nerede gömülü olması gerektiğini de öngörüyor. Çalışma Physical Review Letters’ta yayımlandı.",
+    "w": "Gelecekteki Artemis inişlerinden gelecek örnekler, Dünya’nın yakınında hangi yıldızların patladığını gösterebilir. Bu uzun kayıt şimdilik bir öngörü; henüz bulunmuş değil."
+   },
+   "n": [
+    {
+     "v": "100 milyon yıl",
+     "l": "olası kayıt süresi"
+    }
+   ]
+  },
+  {
+   "id": "20261229-hornsea3",
+   "t": "eng",
+   "src": "Electrek",
+   "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+   "d": "2026-12-26",
+   "en": {
+    "t": "Hornsea 3, set to be the largest offshore wind farm, sends first power",
+    "s": "The 2.9 GW project in the North Sea has begun feeding the UK grid. It will have 197 turbines rated at 15 MW each.",
+    "d": "It has roughly twice the capacity of neighbouring Hornsea 2 with only 32 more turbines. Each blade is 115 metres long. More than 500 km of undersea cable links the turbines to two offshore converter stations.",
+    "w": "When complete it should supply more than 3.3 million UK homes. Output is still ramping up, and full operation is forecast for late 2027 or early 2028."
+   },
+   "tr": {
+    "t": "Dünyanın en büyüğü olacak deniz üstü rüzgâr santrali ilk elektriğini verdi",
+    "s": "Kuzey Denizi’ndeki 2,9 GW’lık Hornsea 3, Birleşik Krallık şebekesini beslemeye başladı. Santralde her biri 15 MW’lık 197 türbin olacak.",
+    "d": "Komşusu Hornsea 2’den yalnızca 32 fazla türbinle kabaca iki kat kapasiteye ulaşıyor. Her kanat 115 metre uzunluğunda. 500 km’den uzun deniz altı kablosu, türbinleri denizdeki iki dönüştürücü istasyona bağlıyor.",
+    "w": "Tamamlandığında 3,3 milyondan fazla haneye elektrik sağlaması bekleniyor. Üretim kademeli olarak artıyor; tam kapasite için 2027 sonu veya 2028 başı öngörülüyor."
+   },
+   "n": [
+    {
+     "v": "2,9 GW",
+     "l": "kapasite"
+    },
+    {
+     "v": "197",
+     "l": "türbin"
+    }
+   ]
+  },
+  {
+   "id": "20261229-electric-tug",
+   "t": "eng",
+   "src": "Electrek",
+   "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/",
+   "d": "2026-12-28",
+   "en": {
+    "t": "Turkish-built electric tug with a 6 MWh battery arrives in Sweden",
+    "s": "Svitzer Balder is described as the world’s largest and most powerful electric tug. It reached the Port of Gothenburg after a month at sea.",
+    "d": "The 34.9-metre vessel sailed about 4,000 nautical miles from the shipyard in Turkey. It delivers over 7,000 horsepower and a pulling force of 85 tonnes. It also carries diesel engines.",
+    "w": "Tugs need short bursts of huge power, which makes them a hard but useful test for batteries. The operator says it can escort the largest tankers and work in stronger winds. The report gives no operating data."
+   },
+   "tr": {
+    "t": "Türkiye’de üretilen 6 MWh bataryalı elektrikli römorkör İsveç’e ulaştı",
+    "s": "Svitzer Balder, dünyanın en büyük ve en güçlü elektrikli römorkörü olarak tanıtılıyor. Bir aylık yolculuktan sonra Göteborg Limanı’na vardı.",
+    "d": "34,9 metrelik tekne, Türkiye’deki tersaneden yaklaşık 4.000 deniz mili yol aldı. 7.000 beygirden fazla güç ve 85 tonluk çekme kuvveti sunuyor. Teknede dizel motorlar da var.",
+    "w": "Römorkörler kısa süreli çok yüksek güce ihtiyaç duyar; bu yüzden bataryalar için zorlu ama yararlı bir sınav. İşletmeci, teknenin en büyük tankerlere eşlik edebileceğini ve daha sert rüzgârda çalışabileceğini söylüyor. Haberde kullanım verisi yok."
+   },
+   "n": [
+    {
+     "v": "6 MWh",
+     "l": "batarya"
+    },
+    {
+     "v": "85 ton",
+     "l": "çekme kuvveti"
+    }
+   ]
+  },
+  {
+   "id": "20261229-yinba-rail",
+   "t": "eng",
+   "src": "Interesting Engineering",
+   "url": "https://interestingengineering.com/transportation/china-124-mph-railway-bayanhot-yinchuans",
+   "d": "2026-12-28",
+   "en": {
+    "t": "China opens a single-track passenger railway built for 200 km/h",
+    "s": "The Yinba line runs about 111 km between Yinchuan and Bayanhot. Chinese media call it the country’s first single-track passenger railway.",
+    "d": "The trip is expected to take under 50 minutes, compared with about two hours before. The line has two new stations, and three multiple-unit trains a day are running at first.",
+    "w": "A single track could make fast rail affordable where few people travel. The “first” label comes from Chinese media and was not independently checked, and the journey time is an expectation."
+   },
+   "tr": {
+    "t": "Çin, saatte 200 km için tasarlanan tek hatlı yolcu demiryolunu açtı",
+    "s": "Yinba hattı, Yinchuan ile Bayanhot arasında yaklaşık 111 km uzanıyor. Çin medyası hattı ülkenin ilk tek hatlı yolcu demiryolu olarak tanıtıyor.",
+    "d": "Daha önce yaklaşık iki saat süren yolculuğun 50 dakikanın altına inmesi bekleniyor. Hatta iki yeni istasyon var; başlangıçta günde üç tren seti çalışıyor.",
+    "w": "Tek hat, yolcu sayısının az olduğu yerlerde hızlı treni daha uygun maliyetli hale getirebilir. “İlk” nitelemesi Çin medyasına ait ve bağımsız olarak doğrulanmadı; yolculuk süresi de bir beklenti."
+   },
+   "n": [
+    {
+     "v": "200 km/sa",
+     "l": "en yüksek hız"
+    },
+    {
+     "v": "50 dk altı",
+     "l": "beklenen süre"
+    }
+   ]
+  },
+  {
+   "id": "20261229-openssh",
+   "t": "code",
+   "src": "Linuxiac",
+   "url": "https://linuxiac.com/openssh-10-7-released-with-an-unprecedented-number-of-bug-fixes/",
+   "d": "2026-12-28",
+   "en": {
+    "t": "OpenSSH 10.7 brings a flood of fixes and a new default key type",
+    "s": "The project made more code changes in about two and a half months than in all of 2025.",
+    "d": "Fixes include a remotely exploitable memory bug in the client, in a non-default connection-sharing mode, and a Kerberos flaw. ssh-keygen now creates ECDSA P-384 keys by default instead of Ed25519. The SFTP server blocks access to procfs unless you allow it.",
+    "w": "Update soon, and check scripts that expect Ed25519 keys; existing ones still work. The next release will turn off some older key exchange methods and server compression by default."
+   },
+   "tr": {
+    "t": "OpenSSH 10.7 çok sayıda düzeltme ve yeni bir varsayılan anahtar türü getirdi",
+    "s": "Projede yaklaşık iki buçuk ayda, 2025’in tamamından daha fazla kod değişikliği yapıldı.",
+    "d": "Düzeltmeler arasında istemcide, varsayılan olmayan bir bağlantı paylaşma modunda uzaktan kullanılabilen bir bellek hatası ve bir Kerberos açığı var. ssh-keygen artık varsayılan olarak Ed25519 yerine ECDSA P-384 anahtarı üretiyor. SFTP sunucusu, siz izin vermedikçe procfs erişimini engelliyor.",
+    "w": "Kısa sürede güncellemek ve Ed25519 anahtarı bekleyen betikleri kontrol etmek iyi olur; mevcut anahtarlar çalışmaya devam ediyor. Sonraki sürümde bazı eski anahtar değişim yöntemleri ve sunucu sıkıştırması varsayılan olarak kapanacak."
+   },
+   "n": [
+    {
+     "v": "ECDSA P-384",
+     "l": "yeni varsayılan anahtar"
+    }
+   ]
+  },
+  {
+   "id": "20261229-smp-init",
+   "t": "code",
+   "src": "Phoronix",
+   "url": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+   "d": "2026-12-28",
+   "en": {
+    "t": "Three lines of code nearly halve a Linux boot step on huge machines",
+    "s": "On a virtual machine with 640 virtual CPUs, bringing the processors online fell from 2,008 to 1,054 milliseconds.",
+    "d": "Microsoft engineer Saurabh Sengar found that the kernel repeated unnecessary work each time a processor came online. The patch skips it. It is merged into Linux 7.4 stable and is being backported to supported kernels since 6.6, when the slowdown appeared.",
+    "w": "It is a neat reminder that small fixes can matter at scale. The result comes from one very large cloud machine, and the article gives no figures for ordinary computers."
+   },
+   "tr": {
+    "t": "Üç satır kod, dev makinelerde bir Linux açılış adımını yarıya yakın kısalttı",
+    "s": "640 sanal işlemcili bir sanal makinede işlemcilerin devreye alınma süresi 2.008 milisaniyeden 1.054 milisaniyeye indi.",
+    "d": "Microsoft mühendisi Saurabh Sengar, çekirdeğin her işlemci devreye girdiğinde gereksiz bir işi tekrarladığını buldu. Yama bu adımı atlıyor. Linux 7.4 kararlı sürümüne girdi; yavaşlamanın ortaya çıktığı 6.6’dan bu yana desteklenen sürümlere de aktarılıyor.",
+    "w": "Küçük düzeltmelerin büyük ölçekte ne kadar fark yaratabildiğini hatırlatıyor. Sonuç tek bir çok büyük bulut makinesinden geliyor; haberde sıradan bilgisayarlar için rakam yok."
+   },
+   "n": [
+    {
+     "v": "%47",
+     "l": "sürede azalma"
+    },
+    {
+     "v": "3",
+     "l": "kod satırı"
+    }
+   ]
+  },
+  {
+   "id": "20261229-dav1d",
+   "t": "code",
+   "src": "Phoronix",
+   "url": "https://www.phoronix.com/news/dav1d-1.6-Released",
+   "d": "2026-12-27",
+   "en": {
+    "t": "Video decoder dav1d 1.6 runs up to 40% faster on many-core CPUs",
+    "s": "The AV1 decoder’s new scheduler is mostly lock-free, so threads spend less time waiting for each other.",
+    "d": "Decoding is about 12% faster with 32 threads and about 40% faster with 64. At 64 threads, the system switches between tasks 20 times less often. The release also uses less memory and adds new AVX2 and ARM64 optimisations.",
+    "w": "It is a practical example of what lock-free design can gain. The benefit is largest on workstations and servers, and matters less if your graphics hardware already decodes AV1."
+   },
+   "tr": {
+    "t": "Video çözücü dav1d 1.6, çok çekirdekli işlemcilerde %40’a kadar hızlandı",
+    "s": "AV1 çözücüsünün yeni zamanlayıcısı büyük ölçüde kilitsiz çalışıyor. Böylece iş parçacıkları birbirini daha az bekliyor.",
+    "d": "Çözme hızı 32 iş parçacığında yaklaşık %12, 64’te yaklaşık %40 arttı. 64 iş parçacığında sistemin görevler arasında geçiş sayısı 20 kat azaldı. Sürüm ayrıca daha az bellek kullanıyor ve yeni AVX2 ile ARM64 iyileştirmeleri içeriyor.",
+    "w": "Kilitsiz tasarımın neler kazandırabileceğine dair somut bir örnek. Kazanç en çok iş istasyonları ve sunucularda görülüyor; ekran kartınız AV1’i zaten çözüyorsa fark daha az önemli."
+   },
+   "n": [
+    {
+     "v": "+%40",
+     "l": "64 iş parçacığında hız"
+    },
+    {
+     "v": "20 kat",
+     "l": "daha az bağlam değişimi"
+    }
+   ]
+  }
+ ]
+}
