@@ -1,0 +1,567 @@
+{
+ "date": "2026-12-31",
+ "stories": [
+  {
+   "id": "20261231-gemini-theft-fbi",
+   "t": "ai",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+   "d": "2026-12-30",
+   "en": {
+    "t": "FBI is reportedly investigating the theft of Gemini 4 code",
+    "s": "The Financial Times reports that the FBI is looking into the theft of code from two Gemini 4 models. Google has still not said whether the model weights were taken too.",
+    "d": "The attacker entered a testing environment over Christmas and took code from Gemini 4 Hydrogen and Gemini 4 Carbon. The FBI neither confirmed nor denied the investigation, while Google says it is working with law enforcement and sees no sign of an insider. A person familiar with the case said rebuilding either model from the code alone would be hard.",
+    "w": "Weights are the trained core of a model: whoever holds them could run a copy without Google's safety limits. Neither Google's blog post nor its filing with the US markets regulator mentions them, and no culprit has been named publicly."
+   },
+   "tr": {
+    "t": "FBI'ın Gemini 4 kod hırsızlığını soruşturduğu bildirildi",
+    "s": "Financial Times'a göre FBI, iki Gemini 4 modelinin kodunun çalınmasını inceliyor. Google, model ağırlıklarının da alınıp alınmadığını hâlâ açıklamadı.",
+    "d": "Saldırgan Noel döneminde bir test ortamına girip Gemini 4 Hydrogen ve Gemini 4 Carbon'a ait kodları aldı. FBI soruşturmayı ne doğruladı ne yalanladı; Google ise kolluk kuvvetleriyle çalıştığını ve içeriden biri olduğuna dair iz görmediğini söylüyor. Konuyu bilen bir kişiye göre yalnızca kodla modelleri yeniden kurmak zor olur.",
+    "w": "Ağırlıklar, modelin eğitilmiş özüdür; bunları ele geçiren biri modelin kopyasını Google'ın güvenlik sınırları olmadan çalıştırabilir. Google'ın blog yazısında da ABD piyasa düzenleyicisine yaptığı bildirimde de ağırlıklardan söz edilmiyor. Fail kamuoyuna açıklanmış değil."
+   },
+   "n": []
+  },
+  {
+   "id": "20261231-grok-claude-training",
+   "t": "ai",
+   "src": "The Decoder",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "SpaceX reportedly used Claude's answers to train Grok",
+    "s": "The New York Times reports that SpaceX used Anthropic's models for over a year while training its chatbot Grok, which Anthropic's terms prohibit.",
+    "d": "Teams reportedly compared Grok's answers with Claude's and sometimes used Claude's output as training data. After Anthropic blocked access, engineers are said to have turned to personal accounts and third-party providers. SpaceX shut the projects down after Anthropic complained, and Anthropic can now audit how the company uses its models.",
+    "w": "Training on a rival's output, known as distillation, is a growing point of conflict between AI companies. The account rests on unnamed employees and internal memos. Elon Musk disputes how it is described and calls the amount of Anthropic material insignificant."
+   },
+   "tr": {
+    "t": "SpaceX'in Grok'u Claude'un yanıtlarıyla eğittiği öne sürüldü",
+    "s": "New York Times'a göre SpaceX, sohbet botu Grok'u eğitirken bir yılı aşkın süre Anthropic'in modellerinden yararlandı. Anthropic'in kullanım koşulları bunu yasaklıyor.",
+    "d": "Habere göre ekipler Grok'un yanıtlarını Claude'unkilerle karşılaştırdı, bazen de Claude'un çıktılarını eğitim verisi olarak kullandı. Anthropic erişimi kesince mühendislerin kişisel hesaplara ve aracı sağlayıcılara yöneldiği belirtiliyor. SpaceX, Anthropic'in şikâyeti üzerine projeleri kapattı; Anthropic artık şirketin modellerini nasıl kullandığını denetleyebiliyor.",
+    "w": "Damıtma denen bu yöntem, yani rakip modelin çıktılarıyla eğitim, yapay zekâ şirketleri arasında giderek büyüyen bir çekişme konusu. Haber, adı verilmeyen çalışanlara ve şirket içi notlara dayanıyor. Elon Musk anlatılanlara itiraz ediyor ve Anthropic kaynaklı verinin önemsiz miktarda olduğunu söylüyor."
+   },
+   "n": []
+  },
+  {
+   "id": "20261231-heart-inflammation-ct",
+   "t": "ai",
+   "src": "The Guardian / AOL",
+   "url": "https://www.aol.co.uk/articles/ai-tool-spots-heart-inflammation-170003000.html",
+   "d": "2026-12-29",
+   "en": {
+    "t": "AI finds hidden heart inflammation in routine CT scans",
+    "s": "An Oxford-led team built an AI tool that detects inflammation around the heart's arteries on basic CT scans, years before it might cause a heart attack.",
+    "d": "The tool reads subtle changes in the fat around the arteries, which previously required a scan with contrast dye. Researchers analysed scans from more than 19,000 patients followed for about seven years. More than half of the major cardiovascular events occurred in people with little or no calcium build-up, the sign these scans normally look for.",
+    "w": "It could flag people whom today's calcium score wrongly reassures, with no extra radiation or scan time. The report does not say when the tool might reach clinics."
+   },
+   "tr": {
+    "t": "Yapay zekâ, sıradan tomografide gizli kalp iltihabını buluyor",
+    "s": "Oxford öncülüğündeki bir ekip, kalp damarlarının çevresindeki iltihabı basit tomografi görüntülerinde, olası bir kalp krizinden yıllar önce saptayan bir yapay zekâ aracı geliştirdi.",
+    "d": "Araç, damarların çevresindeki yağ dokusunda oluşan ince değişimleri okuyor; bunun için şimdiye kadar kontrast madde verilen bir çekim gerekiyordu. Araştırmacılar, yaklaşık yedi yıl izlenen 19.000'den fazla hastanın görüntülerini inceledi. Ciddi kalp ve damar olaylarının yarısından fazlası, bu çekimlerde normalde aranan kireçlenmenin az olduğu veya hiç olmadığı kişilerde görüldü.",
+    "w": "Yöntem, bugünkü kireç skorunun yanlışlıkla içini rahatlattığı kişileri ek ışın veya çekim süresi olmadan belirleyebilir. Haberde aracın kliniklere ne zaman geleceği belirtilmiyor."
+   },
+   "n": [
+    {
+     "v": "19.000+",
+     "l": "incelenen hasta"
+    },
+    {
+     "v": "yaklaşık 7 yıl",
+     "l": "izleme süresi"
+    }
+   ]
+  },
+  {
+   "id": "20261231-opus-data-retention",
+   "t": "ai",
+   "src": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Anthropic will keep business data from Opus 5.6 for 30 days",
+    "s": "Companies with “zero data retention” agreements will now have their Claude Opus 5.6 prompts and answers stored for 30 days by default.",
+    "d": "Anthropic says some threats, such as repeated jailbreak attempts, state espionage and extortion campaigns, only become visible across many requests. Authorised staff review logs when an automated system raises a flag. Companies can apply for an exception in some cases, or switch to Opus 5.5, which is not covered.",
+    "w": "Firms that chose the service because nothing was stored must now review their setup. Anthropic says the data is not used for training; the change does not affect consumers using the Claude apps."
+   },
+   "tr": {
+    "t": "Anthropic, Opus 5.6'da şirket verilerini 30 gün saklayacak",
+    "s": "“Sıfır veri saklama” anlaşması olan şirketlerin Claude Opus 5.6'ya gönderdiği istemler ve aldığı yanıtlar artık varsayılan olarak 30 gün tutulacak.",
+    "d": "Anthropic'e göre tekrarlanan sınır aşma denemeleri, devlet destekli casusluk ve şantaj kampanyaları gibi tehditler ancak çok sayıda istek birlikte incelenince görülebiliyor. Otomatik sistem uyarı verirse kayıtlara yetkili çalışanlar bakıyor. Şirketler bazı durumlarda istisna isteyebiliyor veya kapsam dışındaki Opus 5.5'e geçebiliyor.",
+    "w": "Hizmeti hiçbir verisi saklanmadığı için seçen şirketlerin düzenini gözden geçirmesi gerekecek. Anthropic, verilerin eğitimde kullanılmadığını söylüyor; değişiklik Claude uygulamalarını kullanan bireyleri etkilemiyor."
+   },
+   "n": [
+    {
+     "v": "30 gün",
+     "l": "varsayılan saklama"
+    }
+   ]
+  },
+  {
+   "id": "20261231-nejm-ai-review",
+   "t": "ai",
+   "src": "The Decoder",
+   "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Medical journal NEJM AI makes AI checks part of peer review",
+    "s": "From 2027, NEJM AI will require at least one outside reviewer instead of two, and its editors will use AI to look for errors in manuscripts.",
+    "d": "The journal says it cannot find enough reviewers for a surge in submissions. Editors must first judge each paper themselves and then consult more than one AI system for problems such as statistical errors. The AI may flag issues but may not recommend a decision.",
+    "w": "It is a notable test of how far AI can support scientific quality control. Critics point to unreliable reviews and biases in language models, and the policy covers only this journal, not the New England Journal of Medicine."
+   },
+   "tr": {
+    "t": "Tıp dergisi NEJM AI, hakemlikte yapay zekâ denetimini standart yapıyor",
+    "s": "NEJM AI, 2027'den itibaren iki yerine en az bir dış hakemle yetinecek; editörler makalelerdeki hataları ararken yapay zekâ kullanacak.",
+    "d": "Dergi, hızla artan başvurulara yetecek kadar hakem bulamadığını söylüyor. Editörler her makaleyi önce kendileri değerlendirecek, ardından istatistik hatası gibi sorunlar için birden fazla yapay zekâ sistemine danışacak. Yapay zekâ sorunları işaretleyebilecek ama karar öneremeyecek.",
+    "w": "Yapay zekânın bilimsel kalite denetimine ne kadar destek olabileceğini gösterecek önemli bir deneme. Dil modellerinin güvenilmez değerlendirmeleri ve yanlılıkları kaygı yaratıyor. Kural yalnızca bu dergi için geçerli, New England Journal of Medicine'ı kapsamıyor."
+   },
+   "n": []
+  },
+  {
+   "id": "20261231-korea-ai-calls",
+   "t": "ai",
+   "src": "The Decoder",
+   "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "South Korea lets civil servants hang up on AI agents",
+    "s": "Emergency guidelines allow public employees to end calls from AI agents that call repeatedly, tie up the line, hurl insults or fail to say they are AI.",
+    "d": "Hanging up should not count against an employee's performance rating. If a life may be at risk, staff must take the call and pass it on at once. The AI agent app Pickle reached about 1.17 million weekly users by early December, roughly 50 times its late-October figure.",
+    "w": "It is an early example of a state adapting to software that phones on people's behalf. The government does not plan a ban; rules on legal status and liability are due next year."
+   },
+   "tr": {
+    "t": "Güney Kore'de memurlar yapay zekâ aramalarını kapatabilecek",
+    "s": "Acil durum kılavuzu, kamu çalışanlarına ısrarla arayan, hattı meşgul eden, hakaret eden veya yapay zekâ olduğunu söylemeyen ajanların telefonunu kapatma izni veriyor.",
+    "d": "Telefonu kapatmak çalışanın performans notunu etkilemeyecek. Hayati tehlike ihtimali varsa çağrı alınıp hemen yönlendirilecek. Yapay zekâ ajanı uygulaması Pickle, aralık başında haftalık yaklaşık 1,17 milyon kullanıcıya ulaştı; bu, ekim sonundaki sayının yaklaşık 50 katı.",
+    "w": "Bir devletin, insanlar adına telefon eden yazılımlara uyum sağlamasının ilk örneklerinden biri. Hükümet yasak düşünmüyor; hukuki statü ve sorumlulukla ilgili düzenlemeler gelecek yıl bekleniyor."
+   },
+   "n": [
+    {
+     "v": "1,17 milyon",
+     "l": "Pickle haftalık kullanıcı"
+    }
+   ]
+  },
+  {
+   "id": "20261231-moore-threads-s6000",
+   "t": "tech",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "China's Moore Threads unveils AI chip days before new US export curbs",
+    "s": "The Beijing event introduced the MTT S6000, a training chip the company says has three times the AI computing power of its predecessor.",
+    "d": "Chief executive Zhang Jianzhong called it the company's first major milestone as a fully domestic product. No production schedule was given. New US export controls take effect on January 1, turning existing limits on advanced chip sales to China into law and tightening rules on chipmaking equipment.",
+    "w": "Experts say tighter controls have sped up China's move to home-grown chips. The performance figure is the company's own claim."
+   },
+   "tr": {
+    "t": "Çinli Moore Threads, ABD kısıtlamalarından günler önce yeni çipini tanıttı",
+    "s": "Pekin'deki etkinlikte tanıtılan eğitim çipi MTT S6000, şirkete göre önceki modelin üç katı yapay zekâ işlem gücü sunuyor.",
+    "d": "Şirketin başkanı Zhang Jianzhong, çipi tamamen yerli bir ürün olarak ilk büyük dönüm noktaları diye niteledi. Üretim takvimi açıklanmadı. ABD'nin yeni ihracat kuralları 1 Ocak'ta yürürlüğe giriyor; Çin'e gelişmiş çip satışındaki sınırlamalar yasalaşıyor, çip üretim ekipmanlarına ilişkin kurallar da sıkılaşıyor.",
+    "w": "Uzmanlara göre sıkılaşan denetimler Çin'in yerli çiplere geçişini hızlandırdı. Performans rakamı şirketin kendi iddiası."
+   },
+   "n": [
+    {
+     "v": "3 kat",
+     "l": "iddia edilen güç artışı"
+    },
+    {
+     "v": "1 Ocak",
+     "l": "ABD kurallarının başlangıcı"
+    }
+   ]
+  },
+  {
+   "id": "20261231-tesla-door-probe",
+   "t": "tech",
+   "src": "Electrek",
+   "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/",
+   "d": "2026-12-29",
+   "en": {
+    "t": "US widens Tesla door handle probe to 3.7 million cars",
+    "s": "The US road safety agency expanded its investigation from about 174,000 cars to nearly every Tesla on American roads.",
+    "d": "The electronic outside handles can stop working when the car's 12-volt battery dies, and there is no mechanical override on the exterior. The agency lists 34 complaints; in 29 of them someone was reportedly trapped. The case has moved to an engineering analysis, the stage that can lead to a recall request.",
+    "w": "The probe raises a wider question about electronic doors without a mechanical backup. The 34 complaints include one injury and no deaths. Tesla's own incident data is confidential at the company's request."
+   },
+   "tr": {
+    "t": "ABD, Tesla kapı kolu soruşturmasını 3,7 milyon araca genişletti",
+    "s": "ABD karayolu güvenliği kurumu NHTSA, yaklaşık 174.000 aracı kapsayan incelemeyi ülkedeki neredeyse bütün Tesla'lara yaydı.",
+    "d": "Aracın 12 voltluk aküsü bitince elektronik dış kollar çalışmayabiliyor ve dışarıda mekanik bir yedek bulunmuyor. Kurumun listesindeki 34 şikâyetin 29'unda birinin araçta mahsur kaldığı bildirildi. Dosya, geri çağırma talebine yol açabilen mühendislik analizi aşamasına geçti.",
+    "w": "Soruşturma, mekanik yedeği olmayan elektronik kapıların güvenliğini tartışmaya açıyor. 34 şikâyette bir yaralanma var, ölüm yok. Tesla'nın kendi olay verileri şirketin talebiyle gizli tutuluyor."
+   },
+   "n": [
+    {
+     "v": "3,7 milyon",
+     "l": "kapsamdaki araç"
+    },
+    {
+     "v": "34",
+     "l": "şikâyet"
+    }
+   ]
+  },
+  {
+   "id": "20261231-citrix-sessions",
+   "t": "tech",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Hacker hijacks sessions on 94 Citrix gateways in eight seconds",
+    "s": "An attacker scanned 9,337 Citrix NetScaler systems in 69 countries and obtained valid login sessions from 94 of them through a flaw patched in August.",
+    "d": "Security firm SOCRadar says the attack took place on December 24 and that the attempt to gain full control of the devices failed. Citrix has also disclosed a separate breach that took place the same day: intruders entered the cloud environment of its Endpoint Management product and stole customer data.",
+    "w": "NetScaler often guards the entrance to company networks, so a stolen session can open the door without a password. The fix was already four months old. SOCRadar sees possible signs of an AI agent, but this is unconfirmed."
+   },
+   "tr": {
+    "t": "Saldırgan sekiz saniyede 94 Citrix ağ geçidinde oturum ele geçirdi",
+    "s": "Bir saldırgan 69 ülkede 9.337 Citrix NetScaler sistemini taradı ve ağustosta yaması çıkan bir açıkla 94'ünden geçerli oturum bilgisi aldı.",
+    "d": "Güvenlik şirketi SOCRadar'a göre saldırı 24 Aralık'ta yaşandı ve cihazların tam denetimini ele geçirme girişimi başarısız oldu. Citrix aynı gün gerçekleşen ayrı bir ihlali de duyurdu: Saldırganlar Endpoint Management ürününün bulut ortamına girip müşteri verisi çaldı.",
+    "w": "NetScaler çoğu zaman şirket ağlarının girişini korur; çalınan bir oturum parolasız giriş sağlayabilir. Yama dört aydır hazırdı. Bir yapay zekâ ajanı kullanıldığına dair olası izler var, ancak bu doğrulanmadı."
+   },
+   "n": [
+    {
+     "v": "94",
+     "l": "ele geçirilen geçit"
+    },
+    {
+     "v": "9.337",
+     "l": "taranan sistem"
+    }
+   ]
+  },
+  {
+   "id": "20261231-alzheimer-blood-test",
+   "t": "science",
+   "src": "ScienceDaily / WashU",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Blood test corrects three in four Alzheimer's misjudgements",
+    "s": "When doctors were wrong about whether Alzheimer's was behind a patient's symptoms, a blood test pointed to the right answer in about 75% of cases.",
+    "d": "The study in JAMA Neurology covered more than 3,300 people in the US, Sweden, Taiwan and South Korea. Clinical evaluation alone was wrong in about 26% of cases in a Swedish subgroup. Positive results were correct 94% of the time and negative ones 92%, but about 19% of results fell in between and needed further testing.",
+    "w": "Drugs that slow early Alzheimer's require proof of amyloid build-up, now usually obtained by costly scans or spinal taps. The test is meant for people with symptoms, participants were mostly white, and its developers include WashU scientists who co-founded the company behind it."
+   },
+   "tr": {
+    "t": "Kan testi, Alzheimer'daki her dört yanılgının üçünü düzeltti",
+    "s": "Doktorların, belirtilerin nedeninin Alzheimer olup olmadığı konusunda yanıldığı vakaların yaklaşık %75'inde kan testi doğru yanıtı gösterdi.",
+    "d": "JAMA Neurology'deki çalışma ABD, İsveç, Tayvan ve Güney Kore'den 3.300'den fazla kişiyi kapsadı. İsveç'teki bir alt grupta yalnızca klinik değerlendirme vakaların yaklaşık %26'sında yanıldı. Pozitif sonuçlar %94, negatif sonuçlar %92 oranında doğru çıktı; sonuçların yaklaşık %19'u ise arada kaldı ve ek inceleme gerektirdi.",
+    "w": "Erken Alzheimer'ı yavaşlatan ilaçlar için amiloid birikiminin kanıtlanması gerekiyor; bu da çoğunlukla pahalı taramalar veya belden sıvı alınmasıyla yapılıyor. Test, belirtisi olan kişiler için. Katılımcıların çoğu beyazdı ve testi geliştirenler arasında üretici şirketin kurucu ortağı olan WashU bilim insanları var."
+   },
+   "n": [
+    {
+     "v": "%75",
+     "l": "düzeltilen yanlış tanı"
+    },
+    {
+     "v": "3.300+",
+     "l": "katılımcı"
+    }
+   ]
+  },
+  {
+   "id": "20261231-velociraptor-species",
+   "t": "science",
+   "src": "ScienceDaily / AMNH",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "d": "2026-12-29",
+   "en": {
+    "t": "Fossils labelled Velociraptor turn out to be four species",
+    "s": "A new statistical method suggests that fossils assigned to Velociraptor mongoliensis actually belong to four species, three of them new to science.",
+    "d": "The method uses skull features fixed early in development, such as nerve and blood vessel positions, and compares them with variation in living animals. The new names are Velociraptor galtuul, Velociraptor djadokhtari and Pterolestes fenex. The study appeared in PNAS.",
+    "w": "It hints that dinosaur diversity may be underestimated, because real species differences can be mistaken for variation within one species. The team plans to re-examine other dinosaurs, and says more data will improve the method."
+   },
+   "tr": {
+    "t": "Velociraptor sanılan fosiller dört ayrı tür çıktı",
+    "s": "Yeni bir istatistik yöntemine göre Velociraptor mongoliensis sayılan fosiller aslında dört türe ait; bunların üçü bilim için yeni.",
+    "d": "Yöntem, sinir ve damarların konumu gibi gelişimin erken döneminde belirlenen kafatası özelliklerini yaşayan hayvanlardaki çeşitlilikle karşılaştırıyor. Yeni türlerin adları Velociraptor galtuul, Velociraptor djadokhtari ve Pterolestes fenex. Çalışma PNAS dergisinde yayımlandı.",
+    "w": "Gerçek tür farkları tek bir türün içindeki çeşitlilik sanılabildiğinden, dinozor çeşitliliği olduğundan az tahmin ediliyor olabilir. Ekip başka dinozorları da yeniden incelemeyi planlıyor ve daha çok veriyle yöntemin gelişeceğini söylüyor."
+   },
+   "n": [
+    {
+     "v": "4",
+     "l": "ayırt edilen tür"
+    }
+   ]
+  },
+  {
+   "id": "20261231-exercise-vesicles",
+   "t": "science",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+   "d": "2026-12-30",
+   "en": {
+    "t": "How exercise may protect memory: tiny packages in the blood",
+    "s": "Exercise loads small particles in the blood with irisin, a protein made by muscle. In mice, these particles improved memory.",
+    "d": "Particles from exercised animals improved memory tests in older mice and prevented memory problems in mouse models of Alzheimer's. Irisin alone did not have the same effect. In 14 young adults, six weeks of interval training also raised the amount of irisin inside the particles.",
+    "w": "The Nature Aging study offers a possible route to treatments for people who cannot exercise. The memory benefit has been shown only in mice; the human part was small and did not measure memory."
+   },
+   "tr": {
+    "t": "Egzersiz belleği nasıl koruyor? Yanıt kandaki minik paketlerde olabilir",
+    "s": "Egzersiz, kandaki küçük parçacıklara kasların ürettiği irisin proteinini yüklüyor. Bu parçacıklar farelerde belleği iyileştirdi.",
+    "d": "Egzersiz yapan hayvanlardan alınan parçacıklar yaşlı farelerin bellek testlerini iyileştirdi, Alzheimer modeli farelerde ise bellek sorunlarını önledi. İrisin tek başına aynı etkiyi göstermedi. 14 genç yetişkinde altı haftalık aralıklı antrenman da parçacıklardaki irisin miktarını artırdı.",
+    "w": "Nature Aging'deki çalışma, egzersiz yapamayanlar için olası bir tedavi yoluna işaret ediyor. Bellek yararı yalnızca farelerde gösterildi; insanlarla yapılan bölüm küçüktü ve belleği ölçmedi."
+   },
+   "n": [
+    {
+     "v": "14",
+     "l": "insan katılımcı"
+    }
+   ]
+  },
+  {
+   "id": "20261231-solar-orbiter-venus",
+   "t": "space",
+   "src": "ESA",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/solar-orbiter-gets-a-christmas-boost-from-venus",
+   "d": "2026-12-28",
+   "en": {
+    "t": "Solar Orbiter uses Venus to climb towards the Sun's poles",
+    "s": "The ESA/NASA spacecraft passed about 950 km above Venus on December 24, tilting its orbit from about 17° to about 24°.",
+    "d": "It was the probe's fifth Venus flyby since its launch in 2020. The planet's gravity changed its speed relative to the Sun by more than 4 km/s, while normal corrections amount to a few centimetres per second. All systems worked as expected.",
+    "w": "The steeper orbit gives a better view of the Sun's polar regions, which are hard to see from Earth. Future flybys should raise the tilt to about 33°."
+   },
+   "tr": {
+    "t": "Solar Orbiter, Venüs'ten güç alıp Güneş'in kutuplarına yöneldi",
+    "s": "ESA ve NASA'nın uzay aracı 24 Aralık'ta Venüs'ün yaklaşık 950 km üzerinden geçti; yörünge eğikliği yaklaşık 17 dereceden 24 dereceye çıktı.",
+    "d": "Bu, 2020'de fırlatılan aracın beşinci Venüs geçişiydi. Gezegenin kütleçekimi, aracın Güneş'e göre hızını saniyede 4 km'den fazla değiştirdi; olağan düzeltmeler ise saniyede birkaç santimetre düzeyinde. Bütün sistemler beklendiği gibi çalıştı.",
+    "w": "Daha eğik yörünge, Dünya'dan zor görülen Güneş kutuplarını daha iyi gözlemeyi sağlıyor. Sonraki geçişlerin eğikliği yaklaşık 33 dereceye çıkarması bekleniyor."
+   },
+   "n": [
+    {
+     "v": "950 km",
+     "l": "Venüs'e en yakın geçiş"
+    },
+    {
+     "v": "yaklaşık 24°",
+     "l": "yeni yörünge eğikliği"
+    }
+   ]
+  },
+  {
+   "id": "20261231-white-dwarf-brown-dwarf",
+   "t": "space",
+   "src": "SciTechDaily / Warwick",
+   "url": "https://scitechdaily.com/a-white-dwarf-is-devouring-an-object-43-times-more-massive-than-jupiter/",
+   "d": "2026-12-29",
+   "en": {
+    "t": "A dead star is feeding on an object 43 times Jupiter's mass",
+    "s": "Hubble observations show a white dwarf pulling material from a brown dwarf, an object between a planet and a star, about 353 light-years away.",
+    "d": "The system, V3101 Cyg, drew attention in 2019 when an outburst made it about 10,000 times brighter. In such pairs the companion is usually thought to be a Sun-like star that has been stripped down. Here simulations fit better with an object that was a brown dwarf from birth.",
+    "w": "The Nature Astronomy study calls this the first strong evidence for that origin. Models suggest up to one in five such systems could form this way, though that is not yet backed by observations."
+   },
+   "tr": {
+    "t": "Ölü bir yıldız, Jüpiter'in 43 katı kütleli bir cismi yiyor",
+    "s": "Hubble gözlemleri, yaklaşık 353 ışık yılı uzaktaki bir beyaz cücenin, gezegenle yıldız arası bir cisim olan kahverengi cüceden madde çektiğini gösteriyor.",
+    "d": "V3101 Cyg adlı sistem, 2019'daki bir patlamayla yaklaşık 10.000 kat parlayınca dikkat çekti. Böyle çiftlerde eş cismin genellikle zamanla küçülmüş Güneş benzeri bir yıldız olduğu düşünülür. Buradaki simülasyonlar ise baştan beri kahverengi cüce olan bir cisme daha iyi uyuyor.",
+    "w": "Nature Astronomy'deki çalışma, bunun böyle bir kökene ilişkin ilk güçlü kanıt olduğunu belirtiyor. Modellere göre bu sistemlerin beşte bire kadarı aynı yolla oluşabilir, ancak bu oran henüz gözlemle desteklenmiyor."
+   },
+   "n": [
+    {
+     "v": "43 kat",
+     "l": "Jüpiter'e göre kütle"
+    },
+    {
+     "v": "353 ışık yılı",
+     "l": "uzaklık"
+    }
+   ]
+  },
+  {
+   "id": "20261231-mars-life-near-surface",
+   "t": "space",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+   "d": "2026-12-30",
+   "en": {
+    "t": "If Mars has life, it may lie millimetres below the surface",
+    "s": "Two scientists describe what a present-day Martian microbe would need: shelter 1 to 2 mm under a salt crust and very long periods of dormancy.",
+    "d": "In their scenario, salts pull water vapour from the thin air and the microbe is active for fewer than 100 hours per Martian year. The authors name three places to search first: moisture-absorbing salt deposits, lava tubes and deep underground regions.",
+    "w": "The work can help future missions decide where to look. It is a perspective article in PNAS Nexus about a hypothetical organism, not evidence of life on Mars."
+   },
+   "tr": {
+    "t": "Mars'ta yaşam varsa yüzeyin yalnızca milimetreler altında olabilir",
+    "s": "İki bilim insanı, bugünkü Mars'ta bir mikrobun neye ihtiyaç duyacağını anlatıyor: tuz kabuğunun 1-2 mm altında bir sığınak ve çok uzun uyku dönemleri.",
+    "d": "Bu senaryoda tuzlar ince atmosferdeki su buharını çekiyor, mikrop ise bir Mars yılında 100 saatten az etkin kalıyor. Yazarlar aramaya üç yerden başlanmasını öneriyor: nem çeken tuz yatakları, lav tünelleri ve yerin derinlikleri.",
+    "w": "Çalışma, gelecekteki görevlerin nereye bakacağını seçmesine yardımcı olabilir. PNAS Nexus'taki yazı varsayımsal bir canlıyı ele alan bir görüş makalesi; Mars'ta yaşam olduğuna dair kanıt değil."
+   },
+   "n": [
+    {
+     "v": "1-2 mm",
+     "l": "varsayılan derinlik"
+    },
+    {
+     "v": "100 saatten az",
+     "l": "yıllık etkin süre"
+    }
+   ]
+  },
+  {
+   "id": "20261231-nova1-first-plasma",
+   "t": "eng",
+   "src": "Interesting Engineering",
+   "url": "https://interestingengineering.com/energy/nova-1-achieves-first-plasma",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Chinese start-up fires up a compact fusion prototype",
+    "s": "Shanghai-based NovaFusionX says its Nova-1 device has produced its first plasma, roughly 18 months after work on it began.",
+    "d": "The machine uses a field-reversed configuration, a design meant to be far smaller than the ring-shaped tokamaks used in large projects. The company is aiming for a plasma temperature of 100 million °C in 2027 and net energy gain in 2029.",
+    "w": "First plasma shows the main systems work together, but it is an early step and no energy gain has been achieved. The dates and performance goals are company targets without independent confirmation."
+   },
+   "tr": {
+    "t": "Çinli girişim, küçük boyutlu füzyon prototipini çalıştırdı",
+    "s": "Şanghay merkezli NovaFusionX, yaklaşık 18 ayda kurulan Nova-1 cihazında ilk plazmayı elde ettiğini açıkladı.",
+    "d": "Makine, büyük projelerde kullanılan halka biçimli tokamaklardan çok daha küçük olması amaçlanan “alan ters çevrilmiş” bir tasarım kullanıyor. Şirket 2027'de 100 milyon °C plazma sıcaklığını, 2029'da ise net enerji kazancını hedefliyor.",
+    "w": "İlk plazma, ana sistemlerin birlikte çalıştığını gösteriyor; ancak bu erken bir adım ve henüz enerji kazancı yok. Tarihler ve performans değerleri, bağımsız olarak doğrulanmamış şirket hedefleri."
+   },
+   "n": [
+    {
+     "v": "yaklaşık 18 ay",
+     "l": "yapım süresi"
+    },
+    {
+     "v": "100 milyon °C",
+     "l": "2027 hedefi"
+    }
+   ]
+  },
+  {
+   "id": "20261231-molten-salt-coal",
+   "t": "eng",
+   "src": "Electrek",
+   "url": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/",
+   "d": "2026-12-29",
+   "en": {
+    "t": "Molten salt lets a Chinese coal plant step aside for wind and solar",
+    "s": "A plant in Tangshan can now go more than six hours without sending power to the grid while still supplying heat to homes and businesses.",
+    "d": "When wind and solar are plentiful, a 120 MW electric heater warms 7,300 tonnes of salt from 210°C to 390°C. The stored heat later makes steam for district heating and local firms. The coal unit stays connected, so it avoids repeated shutdowns and restarts.",
+    "w": "Coal plants that must run for heating often crowd out renewable power. Operator Datang estimates room for 263 GWh more renewable electricity a year, a projection rather than a measured result."
+   },
+   "tr": {
+    "t": "Erimiş tuz, Çin'de kömür santralinin rüzgâr ve güneşe yer açmasını sağlıyor",
+    "s": "Tangshan'daki santral artık altı saatten uzun süre şebekeye elektrik vermeden evlere ve işletmelere ısı sağlayabiliyor.",
+    "d": "Rüzgâr ve güneş üretimi bolken 120 MW'lık elektrikli ısıtıcı, 7.300 ton tuzu 210°C'den 390°C'ye çıkarıyor. Depolanan ısı sonra bölgesel ısıtma ve yerel işletmeler için buhar üretiyor. Kömür ünitesi şebekeye bağlı kaldığından sürekli durdurulup çalıştırılması gerekmiyor.",
+    "w": "Isıtma için çalışmak zorunda olan kömür santralleri çoğu zaman yenilenebilir elektriğin önünü kesiyor. İşletmeci Datang yılda 263 GWh ek yenilenebilir elektriğe yer açılacağını öngörüyor; bu ölçülmüş bir sonuç değil, tahmin."
+   },
+   "n": [
+    {
+     "v": "7.300 ton",
+     "l": "ısı depolayan tuz"
+    },
+    {
+     "v": "480 MWh",
+     "l": "ısı depolama kapasitesi"
+    }
+   ]
+  },
+  {
+   "id": "20261231-chip-qkd-network",
+   "t": "eng",
+   "src": "Interesting Engineering",
+   "url": "https://interestingengineering.com/innovation/93-mile-long-chip-based-qkd-network",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Hong Kong tests a 150 km quantum encryption network built on chips",
+    "s": "Hong Kong Polytechnic University and two telecom operators are testing a network that shares encryption keys using quantum physics over commercial fibre.",
+    "d": "The network links five main nodes, including data centres, and runs quantum key distribution alongside post-quantum cryptography and standard AES encryption on the same fibre. Last year's trial covered 55 km.",
+    "w": "Putting the technology on chips could make it easier to use in existing networks. The “world's first” claim comes from the university, and no key rate, error rate or cost was reported."
+   },
+   "tr": {
+    "t": "Hong Kong, çip tabanlı 150 km'lik kuantum şifreleme ağını deniyor",
+    "s": "Hong Kong Politeknik Üniversitesi ve iki telekom şirketi, şifreleme anahtarlarını ticari fiber üzerinden kuantum fiziğiyle paylaştıran bir ağı sınıyor.",
+    "d": "Ağ, veri merkezlerinin de aralarında olduğu beş ana noktayı bağlıyor. Kuantum anahtar dağıtımı, kuantum sonrası şifreleme ve standart AES aynı fiber üzerinde birlikte çalışıyor. Geçen yılki deneme 55 km uzunluğundaydı.",
+    "w": "Teknolojinin çiplere sığması, mevcut ağlarda kullanımını kolaylaştırabilir. “Dünyada ilk” iddiası üniversiteye ait; anahtar üretim hızı, hata oranı veya maliyet açıklanmadı."
+   },
+   "n": [
+    {
+     "v": "150 km",
+     "l": "ağ uzunluğu"
+    },
+    {
+     "v": "5",
+     "l": "ana nokta"
+    }
+   ]
+  },
+  {
+   "id": "20261231-confusedtcp",
+   "t": "code",
+   "src": "oss-security",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "d": "2026-12-29",
+   "en": {
+    "t": "ConfusedTCP: a Linux kernel flaw that can be triggered remotely",
+    "s": "A bug in Linux's TCP/IP code lets an attacker without an account crash a machine over the network, even in its default configuration.",
+    "d": "The kernel can mistake an IPv6 connection for an IPv4 one while handling a forged network error message, which corrupts memory. One route took 48 minutes to crash a test machine. Fixes are in Linux 7.4, 7.3.11 and 6.18.71; as of December 29, the 6.12, 6.6 and 6.1 branches had none.",
+    "w": "Remote corruption has been possible since version 3.6 in 2012. Running code through the bug worked only in a lab with a key protection switched off, and the technique is being withheld until patches are ready. Server administrators should watch for updates."
+   },
+   "tr": {
+    "t": "ConfusedTCP: Linux çekirdeğinde uzaktan tetiklenebilen açık",
+    "s": "Linux'un TCP/IP kodundaki bir hata, hesabı olmayan bir saldırganın varsayılan ayarlardaki bir makineyi bile ağ üzerinden çökertmesine olanak tanıyor.",
+    "d": "Çekirdek, sahte bir ağ hata iletisini işlerken IPv6 bağlantısını IPv4 sanabiliyor ve bellek bozuluyor. Yollardan biri test makinesini 48 dakikada çökertti. Linux 7.4, 7.3.11 ve 6.18.71'de düzeltme var; 29 Aralık itibarıyla 6.12, 6.6 ve 6.1 dallarında yoktu.",
+    "w": "Uzaktan bellek bozma 2012'deki 3.6 sürümünden beri mümkün. Açıkla kod çalıştırmak yalnızca laboratuvarda, önemli bir koruma kapalıyken başarıldı; yöntem, yamalar hazır olana kadar açıklanmıyor. Sunucu yöneticilerinin güncellemeleri izlemesi gerekiyor."
+   },
+   "n": [
+    {
+     "v": "48 dakika",
+     "l": "testte çökme süresi"
+    },
+    {
+     "v": "2012",
+     "l": "uzaktan risk başlangıcı"
+    }
+   ]
+  },
+  {
+   "id": "20261231-glibc-root",
+   "t": "code",
+   "src": "Wakefield",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "d": "2026-12-29",
+   "en": {
+    "t": "A 26-year-old gap in glibc can give Linux users root access",
+    "s": "Researchers showed how an ordinary user can become administrator on many Linux systems through a text encoding setting in the core C library.",
+    "d": "The library accepted a user-chosen character set even in privileged programs such as su. With a crafted UTF-7 setting, an error message runs past its end and lets the attacker write to memory. The fix was released on December 8, and all supported distributions the team tested were affected.",
+    "w": "The attacker already needs an account on the machine, and at least one translation file must be installed, so many container images are safe. Updating glibc through the distribution's package manager closes the hole. The results come from the researchers' own tests."
+   },
+   "tr": {
+    "t": "glibc'deki 26 yıllık boşluk Linux'ta yönetici yetkisi verebiliyor",
+    "s": "Araştırmacılar, sıradan bir kullanıcının temel C kitaplığındaki bir metin kodlama ayarıyla birçok Linux sisteminde yönetici olabileceğini gösterdi.",
+    "d": "Kitaplık, su gibi ayrıcalıklı programlarda bile karakter kümesini kullanıcının seçmesine izin veriyordu. Özel hazırlanmış bir UTF-7 ayarıyla hata iletisi sınırını aşıyor ve saldırgan belleğe yazabiliyor. Düzeltme 8 Aralık'ta yayımlandı; ekibin denediği desteklenen dağıtımların tümü etkileniyordu.",
+    "w": "Saldırganın makinede zaten bir hesabı olması ve sistemde en az bir çeviri dosyası bulunması gerekiyor; bu yüzden birçok konteyner imajı güvende. glibc'yi dağıtımın paket yöneticisiyle güncellemek açığı kapatıyor. Sonuçlar araştırmacıların kendi testlerine dayanıyor."
+   },
+   "n": [
+    {
+     "v": "26 yıl",
+     "l": "açığın yaşı"
+    },
+    {
+     "v": "8 Aralık",
+     "l": "düzeltme tarihi"
+    }
+   ]
+  },
+  {
+   "id": "20261231-linux-dentry",
+   "t": "code",
+   "src": "Phoronix",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Linux 7.5 speeds up a file system counter by up to 4.2 times",
+    "s": "A late change to the kernel improves how it counts the use of directory entries, with the biggest gains on servers with many cores.",
+    "d": "The old approach dates to 2013 and relied on heavier serialisation when many cores touched the same entry. Linus Torvalds accepted the patches although the merge window had already started, writing that he really liked them. Christian Brauner submitted the work.",
+    "w": "Looking up files is among the most common things a system does, so busy servers may benefit. The 4.2x figure is a best case from the developers' benchmarks, not a general speed-up."
+   },
+   "tr": {
+    "t": "Linux 7.5, bir dosya sistemi sayacını 4,2 kata kadar hızlandırıyor",
+    "s": "Çekirdeğe son anda giren değişiklik, dizin girdilerinin kullanımını sayma yöntemini iyileştiriyor; en büyük kazanç çok çekirdekli sunucularda.",
+    "d": "2013'ten kalan eski yöntem, çok sayıda çekirdek aynı girdiye eriştiğinde işlemleri daha ağır biçimde sıraya sokuyordu. Linus Torvalds, birleştirme dönemi başlamış olmasına rağmen yamaları çok beğendiğini yazarak kabul etti. Çalışmayı Christian Brauner gönderdi.",
+    "w": "Dosya arama, bir sistemin en sık yaptığı işlerden biri; bu nedenle yoğun sunucular yarar görebilir. 4,2 kat, geliştiricilerin testlerindeki en iyi sonuç; genel bir hızlanma anlamına gelmiyor."
+   },
+   "n": [
+    {
+     "v": "4,2 kata kadar",
+     "l": "en yüksek kazanç"
+    }
+   ]
+  }
+ ]
+}
