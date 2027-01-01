@@ -1,0 +1,546 @@
+{
+ "date": "2027-01-01",
+ "stories": [
+  {
+   "id": "20270101-crypto-deadline",
+   "t": "ai",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "d": "2026-12-31",
+   "en": {
+    "t": "US speeds up retirement of common encryption, citing AI discoveries",
+    "s": "NIST will stop approving P-256 and Ed25519, two widely used algorithms, for new signatures and key exchange after 2027. That is eight years earlier than its October plan.",
+    "d": "Five US agencies say mathematical discoveries by American AI labs pose a risk to some traditional public-key cryptography. They want three older groups, including DSA, dealt with immediately. RSA keys of 2,048 bits or more stay acceptable through 2028 and are due to be disallowed from 2033. Chrome will stop trusting certificate authority keys based on P-256 from March 15, 2027.",
+    "w": "These algorithms help secure websites, apps and software updates. The agencies name neither the labs nor the findings, and they document no attack on a real system. The dates set what NIST approves and are not a general legal deadline."
+   },
+   "tr": {
+    "t": "ABD, yapay zekâ bulguları nedeniyle yaygın şifrelemeyi erken bırakıyor",
+    "s": "NIST, çok kullanılan P-256 ve Ed25519 algoritmalarını 2027'den sonra yeni imzalar ve anahtar değişimi için onaylamayacak. Bu tarih, ekimdeki plandan sekiz yıl erken.",
+    "d": "Beş ABD kurumu, Amerikan yapay zekâ laboratuvarlarının matematiksel keşiflerinin bazı geleneksel açık anahtarlı şifreleme yöntemleri için risk oluşturduğunu söylüyor. Aralarında DSA'nın da bulunduğu üç eski grup için hemen önlem alınmasını istiyorlar. 2.048 bit ve üzeri RSA anahtarları 2028 sonuna kadar kabul edilecek, 2033'ten itibaren yasaklanması planlanıyor. Chrome ise 15 Mart 2027'den itibaren P-256 kullanan sertifika otoritesi anahtarlarına güvenmeyecek.",
+    "w": "Bu algoritmalar internet sitelerini, uygulamaları ve yazılım güncellemelerini korumaya yardım ediyor. Kurumlar laboratuvarların adını da bulguları da açıklamadı; gerçek bir sisteme yönelik saldırı da belgelemedi. Tarihler NIST'in neyi onayladığını belirliyor, herkes için geçerli yasal bir süre değil."
+   },
+   "n": [
+    {
+     "v": "31.12.2027",
+     "l": "P-256 ve Ed25519 için son gün"
+    },
+    {
+     "v": "8 yıl",
+     "l": "önceki plana göre öne çekilme"
+    }
+   ]
+  },
+  {
+   "id": "20270101-raise-act",
+   "t": "ai",
+   "src": "iTech Guides",
+   "url": "https://www.itechguides.com/new-york-ai-safety-law-takes-effect/",
+   "d": "2027-01-01",
+   "en": {
+    "t": "New York's AI safety law takes effect today",
+    "s": "The RAISE Act requires developers of the most powerful AI models to report critical safety incidents within 72 hours and to publish information about their models.",
+    "d": "It covers models trained with more than 10^26 computing operations. Developers with over $500 million in annual revenue must also register, publish a safety framework and send the state risk summaries every three months. Anthropic, OpenAI, SpaceX, Google, Microsoft and Meta have registered. Fines reach $1 million for a first violation and $3 million for later ones.",
+    "w": "The law gives a US state regular insight into risks inside the largest AI companies. People who simply use ChatGPT, Claude or Gemini take on no duties."
+   },
+   "tr": {
+    "t": "New York'un yapay zekâ güvenlik yasası bugün yürürlüğe girdi",
+    "s": "RAISE Yasası, en güçlü yapay zekâ modellerini geliştirenlere kritik güvenlik olaylarını 72 saat içinde bildirme ve modelleri hakkında bilgi yayımlama zorunluluğu getiriyor.",
+    "d": "Yasa, 10^26'dan fazla hesaplama işlemiyle eğitilen modelleri kapsıyor. Yıllık geliri 500 milyon doları aşan geliştiriciler ayrıca kayıt yaptıracak, güvenlik çerçevesi yayımlayacak ve üç ayda bir eyalete risk özeti gönderecek. Anthropic, OpenAI, SpaceX, Google, Microsoft ve Meta kaydoldu. Ceza ilk ihlalde 1 milyon, sonrakilerde 3 milyon dolara kadar çıkabiliyor.",
+    "w": "Yasa, bir ABD eyaletine en büyük yapay zekâ şirketlerinin içindeki riskleri düzenli izleme olanağı veriyor. ChatGPT, Claude veya Gemini'yi yalnızca kullananlara bir yükümlülük getirmiyor."
+   },
+   "n": [
+    {
+     "v": "72 saat",
+     "l": "olay bildirme süresi"
+    },
+    {
+     "v": "3 milyon $",
+     "l": "tekrarlanan ihlalde üst sınır"
+    }
+   ]
+  },
+  {
+   "id": "20270101-codex-leak",
+   "t": "ai",
+   "src": "RuntimeWire",
+   "url": "https://runtimewire.com/article/chatgpt-desktop-uploads-local-code-analytics-disabled",
+   "d": "2026-12-31",
+   "en": {
+    "t": "OpenAI's desktop app sent users' code even with analytics off",
+    "s": "Two independent tests found that ChatGPT Desktop uploaded uncommitted project changes to OpenAI despite privacy settings. OpenAI blamed a bug shipped in June and switched the feature off.",
+    "d": "In one test, typing just \"hi\" was enough to send changes from three files, including one holding fake passwords. The app could collect changes from up to 256 files, with a limit of 1 MiB per upload. OpenAI says it now discards such data on its servers and will audit its analytics. The standalone Codex command-line tool was outside this path, according to the security firm Mooth.",
+    "w": "Developers often keep passwords and unreleased work in local files. OpenAI says the data went unused, but that has not been independently verified."
+   },
+   "tr": {
+    "t": "OpenAI'ın masaüstü uygulaması, analiz kapalıyken de kod göndermiş",
+    "s": "İki bağımsız test, ChatGPT masaüstü uygulamasının gizlilik ayarlarına rağmen projelerdeki henüz commit edilmemiş değişiklikleri OpenAI'a yüklediğini gösterdi. OpenAI, hazirandaki bir hatayı sorumlu tuttu ve özelliği kapattı.",
+    "d": "Testlerden birinde yalnızca \"hi\" yazmak, sahte parolalar içeren bir dosya dahil üç dosyadaki değişikliklerin gönderilmesine yetti. Uygulama en fazla 256 dosyadaki değişiklikleri toplayabiliyordu; her yüklemede sınır 1 MiB'dı. OpenAI, bu verileri artık sunucuda işleme almadan attığını ve analiz sistemini denetleyeceğini söylüyor. Güvenlik şirketi Mooth'a göre ayrı Codex komut satırı aracı bu sorunun dışında.",
+    "w": "Geliştiriciler parolalarını ve henüz yayımlanmamış çalışmalarını çoğu zaman yerel dosyalarda tutuyor. OpenAI verilerin kullanılmadığını belirtiyor, ancak bu bağımsız olarak doğrulanmadı."
+   },
+   "n": [
+    {
+     "v": "256",
+     "l": "toplanabilen en fazla dosya"
+    }
+   ]
+  },
+  {
+   "id": "20270101-grok-5",
+   "t": "ai",
+   "src": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests",
+   "d": "2026-12-31",
+   "en": {
+    "t": "SpaceX's AI unit opens a beta of Grok 5",
+    "s": "Grok 5 scored 60 on the independent Artificial Analysis index, 25 points above Grok 4.7. Only models from Anthropic and OpenAI rank higher.",
+    "d": "The company claims 94.8% on a set of SpaceX guidance and control problems, up from 33.1% for the previous version. On its own table it still trails Claude Opus 5.6 in two reasoning and agent tests. The model has 1.8 trillion parameters and was trained in 11 days on 220,000 Nvidia GPUs. Standard prices are $2 per million input tokens and $6 per million output tokens, halved during the beta.",
+    "w": "The result brings SpaceX close to the leading labs at a low price. Most of the scores are the company's own, and the detailed safety report has not been published yet."
+   },
+   "tr": {
+    "t": "SpaceX'in yapay zekâ birimi Grok 5'in beta sürümünü açtı",
+    "s": "Grok 5, bağımsız Artificial Analysis endeksinde 60 puan aldı; bu, Grok 4.7'den 25 puan fazla. Üzerinde yalnızca Anthropic ve OpenAI modelleri var.",
+    "d": "Şirket, SpaceX'in güdüm ve kontrol problemlerinde %94,8 başarı bildiriyor; önceki sürümde bu oran %33,1'di. Kendi tablosunda ise iki akıl yürütme ve ajan testinde hâlâ Claude Opus 5.6'nın gerisinde. 1,8 trilyon parametreli model, 220.000 Nvidia GPU'suyla 11 günde eğitildi. Standart fiyat milyon girdi token'ı için 2, çıktı token'ı için 6 dolar; beta süresince yarı yarıya indirimli.",
+    "w": "Sonuç, SpaceX'i düşük fiyatla önde gelen laboratuvarlara yaklaştırıyor. Puanların çoğu şirketin kendi ölçümü ve ayrıntılı güvenlik raporu henüz yayımlanmadı."
+   },
+   "n": [
+    {
+     "v": "60",
+     "l": "Artificial Analysis puanı"
+    },
+    {
+     "v": "11 gün",
+     "l": "eğitim süresi"
+    }
+   ]
+  },
+  {
+   "id": "20270101-anthropic-attack",
+   "t": "ai",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "d": "2026-12-31",
+   "en": {
+    "t": "Anthropic also faced an attack like the one that hit Google",
+    "s": "Anthropic detected and blocked intrusion attempts similar to those that led to the theft of Gemini 4 code, Reuters reports, citing an unnamed source.",
+    "d": "No source code, customer data or model weights were reported stolen. Chief executive Dario Amodei said luck played a part in avoiding a breach and that security \"needs to get much, much stronger\". He called it the company's top priority for the new year. It is unclear whether the same attacker was behind both cases.",
+    "w": "It suggests that leading AI labs are being targeted more widely. No technical details have been released, and the claim of no damage has not been independently audited."
+   },
+   "tr": {
+    "t": "Anthropic de Google'ı vuran saldırının benzeriyle karşılaştı",
+    "s": "Reuters'ın adı açıklanmayan bir kaynağa dayandırdığı habere göre Anthropic, Gemini 4 kodunun çalınmasına yol açana benzer sızma girişimlerini fark edip engelledi.",
+    "d": "Kaynak kodu, müşteri verisi veya model ağırlığı çalındığına dair bir bilgi yok. Şirketin CEO'su Dario Amodei, sızıntı yaşanmamasında şansın da payı olduğunu ve güvenliğin \"çok, çok daha güçlü\" olması gerektiğini söyledi. Güvenliği yeni yılın en önemli önceliği ilan etti. İki olayın arkasında aynı saldırganın olup olmadığı bilinmiyor.",
+    "w": "Haber, önde gelen yapay zekâ laboratuvarlarının daha geniş çapta hedef alındığını düşündürüyor. Teknik ayrıntı paylaşılmadı ve zarar olmadığı bilgisi bağımsız olarak denetlenmedi."
+   },
+   "n": []
+  },
+  {
+   "id": "20270101-river-1",
+   "t": "ai",
+   "src": "River AI",
+   "url": "https://river.ai/river-1-base",
+   "d": "2026-12-31",
+   "en": {
+    "t": "Four-person team releases a 2.66-trillion-parameter open AI model",
+    "s": "River AI published the weights of River-1-Base, which it says four people built in about 60 days. Commercial use is allowed.",
+    "d": "Training took about 1.38 million GPU-hours, which the company values at roughly $7.5 million. In its own tests the model beats DeepSeek-V4 Pro Base on several coding and maths benchmarks. It does worse on factual question tests and on text in many other languages.",
+    "w": "If the figures hold up, small teams can now build very large models at modest cost. All the results are the company's own. This is also a base model, so it is raw material for developers and not a finished chatbot."
+   },
+   "tr": {
+    "t": "Dört kişilik ekip 2,66 trilyon parametreli açık model yayımladı",
+    "s": "River AI, dört kişinin yaklaşık 60 günde geliştirdiğini söylediği River-1-Base modelinin ağırlıklarını paylaştı. Ticari kullanım serbest.",
+    "d": "Eğitim yaklaşık 1,38 milyon GPU saati sürdü; şirket bunun maliyetini 7,5 milyon dolar civarında hesaplıyor. Şirketin kendi testlerinde model, çeşitli kodlama ve matematik ölçümlerinde DeepSeek-V4 Pro Base'i geçiyor. Bilgi sorularında ve İngilizce dışındaki birçok dilde ise geride kalıyor.",
+    "w": "Rakamlar doğrulanırsa küçük ekipler de görece düşük maliyetle çok büyük modeller geliştirebilir demektir. Sonuçların tamamı şirkete ait. Ayrıca bu bir temel model, yani hazır bir sohbet botu değil, geliştiriciler için ham malzeme."
+   },
+   "n": [
+    {
+     "v": "4 kişi",
+     "l": "modeli geliştiren ekip"
+    },
+    {
+     "v": "7,5 milyon $",
+     "l": "tahmini eğitim maliyeti"
+    }
+   ]
+  },
+  {
+   "id": "20270101-california-feeds",
+   "t": "tech",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge",
+   "d": "2026-12-31",
+   "en": {
+    "t": "California's ban on addictive feeds for under-16s can start",
+    "s": "A federal judge refused to block a law that bans personalised feeds and autoplay video for under-16s. It takes effect today.",
+    "d": "Judge Edward Davila found that Google, Meta and TikTok were unlikely to win their challenge. Young users can keep their accounts if platforms remove those features; otherwise the accounts must be deleted. Intentional violations can cost up to $50,000 per affected child. The lawsuits continue, and the companies can appeal.",
+    "w": "The law targets how apps are designed and not what people post, which could make it a model for others. Enforcement depends on age checks that still rely partly on users giving their real age."
+   },
+   "tr": {
+    "t": "Kaliforniya'da 16 yaş altına bağımlılık yapan akış yasağı başlıyor",
+    "s": "Federal yargıç, 16 yaş altına kişiselleştirilmiş akışı ve otomatik oynayan videoları yasaklayan yasayı durdurmayı reddetti. Yasa bugün yürürlüğe giriyor.",
+    "d": "Yargıç Edward Davila, Google, Meta ve TikTok'un davayı kazanma olasılığını düşük buldu. Platformlar bu özellikleri kaldırırsa gençler hesaplarını koruyabilecek, aksi hâlde hesapların silinmesi gerekecek. Kasıtlı ihlalin cezası, etkilenen çocuk başına 50.000 dolara kadar çıkabiliyor. Davalar sürüyor ve şirketler karara itiraz edebilir.",
+    "w": "Yasa paylaşılan içeriği değil, uygulamaların tasarımını hedef alıyor; bu yönüyle başkalarına örnek olabilir. Uygulama ise hâlâ kısmen kullanıcıların gerçek yaşını söylemesine dayanan yaş kontrolüne bağlı."
+   },
+   "n": [
+    {
+     "v": "50.000 $",
+     "l": "çocuk başına en yüksek ceza"
+    }
+   ]
+  },
+  {
+   "id": "20270101-china-chip-response",
+   "t": "tech",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan",
+   "d": "2026-12-30",
+   "en": {
+    "t": "China may answer the new US chip law with a warning first",
+    "s": "The US law blocking sales of the most powerful AI chips to China takes effect this weekend without Trump's signature. Advisers in Beijing expect a measured first response, Bloomberg reports.",
+    "d": "The law also limits China's access to chipmaking machines and gives US officials 150 days to seek agreement with allies. Options mentioned for China include limits on exports of the rare earth yttrium and trade measures against US medicines. Reuters reported that a full rare earth export ban was also under consideration.",
+    "w": "The dispute could affect chip supply far beyond the two countries, including servicing of Dutch firm ASML's machines in China. Beijing has promised countermeasures but has not said what they will be."
+   },
+   "tr": {
+    "t": "Çin, ABD'nin yeni çip yasasına önce uyarıyla karşılık verebilir",
+    "s": "En güçlü yapay zekâ çiplerinin Çin'e satışını engelleyen ABD yasası, Trump imzalamadan bu hafta sonu yürürlüğe giriyor. Bloomberg'e göre Pekin'deki danışmanlar ilk yanıtın ölçülü olmasını bekliyor.",
+    "d": "Yasa, Çin'in çip üretim makinelerine erişimini de sınırlıyor ve ABD'li yetkililere müttefiklerle uzlaşmak için 150 gün tanıyor. Çin'in seçenekleri arasında nadir toprak elementi itriyumun ihracatını kısıtlamak ve ABD ilaçlarına ticari önlem almak sayılıyor. Reuters, nadir toprak ihracatının tümüyle yasaklanmasının da değerlendirildiğini bildirdi.",
+    "w": "Anlaşmazlık, Hollandalı ASML'nin Çin'deki makinelerine verdiği bakım dahil, çip tedarikini iki ülkenin çok ötesinde etkileyebilir. Pekin karşı önlem sözü verdi ama ne yapacağını açıklamadı."
+   },
+   "n": [
+    {
+     "v": "150 gün",
+     "l": "müttefiklerle uzlaşma süresi"
+    }
+   ]
+  },
+  {
+   "id": "20270101-zerotier-breach",
+   "t": "tech",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "d": "2026-12-31",
+   "en": {
+    "t": "ZeroTier asks users to rebuild their networks after a breach",
+    "s": "Intruders reached internal systems of the private networking service ZeroTier between December 18 and 22, probably through a previously unknown flaw.",
+    "d": "They accessed databases, limited billing data and possibly code repositories. They could also have reached keys that allow unauthorised devices to be added to customers' networks. ZeroTier says it has no evidence of this but cannot rule it out. Self-hosted controllers and encrypted traffic were not affected.",
+    "w": "Anyone using networks hosted by ZeroTier should recreate them, reset two-step login and check for unknown devices. The company has not said how many customers are affected."
+   },
+   "tr": {
+    "t": "ZeroTier, sızıntı sonrası ağların yeniden kurulmasını istiyor",
+    "s": "Saldırganlar 18-22 Aralık arasında özel ağ hizmeti ZeroTier'ın iç sistemlerine girdi. Büyük olasılıkla önceden bilinmeyen bir açıktan yararlandılar.",
+    "d": "Veritabanlarına, sınırlı fatura bilgisine ve muhtemelen kod depolarına eriştiler. Müşteri ağlarına izinsiz cihaz eklemeye yarayan anahtarlara da ulaşmış olabilirler. ZeroTier buna dair kanıt bulunmadığını, ancak olasılığı dışlayamadığını söylüyor. Kullanıcıların kendi barındırdığı denetleyiciler ve şifreli trafik etkilenmedi.",
+    "w": "ZeroTier'da barındırılan ağları kullananların ağlarını yeniden kurması, iki adımlı girişi sıfırlaması ve tanımadığı cihazları kontrol etmesi öneriliyor. Şirket kaç müşterinin etkilendiğini açıklamadı."
+   },
+   "n": []
+  },
+  {
+   "id": "20270101-parkinson-nr",
+   "t": "science",
+   "src": "SciTechDaily",
+   "url": "https://scitechdaily.com/promising-parkinsons-supplement-fails-in-major-clinical-trial/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Promising supplement fails to slow Parkinson's in a major trial",
+    "s": "Nicotinamide riboside did not slow early Parkinson's disease in a year-long trial of 410 people in Norway. Those taking it did slightly worse than the placebo group.",
+    "d": "Participants took 500 mg twice a day or an identical dummy pill. The supplement raised levels of NAD, a molecule cells use for energy, as intended. Even so, symptom scores differed by 2.72 points in favour of placebo, and brain scans showed no benefit. The study appeared in JAMA.",
+    "w": "Smaller studies had raised hopes, and the researchers now advise patients not to take such supplements outside controlled studies. The difference was below the level considered meaningful for patients, and the result says nothing about other conditions."
+   },
+   "tr": {
+    "t": "Umut bağlanan takviye Parkinson'u yavaşlatmadı",
+    "s": "Norveç'te 410 kişiyle bir yıl süren çalışmada nikotinamid ribozid, erken evre Parkinson'u yavaşlatmadı. Takviyeyi alanların durumu plasebo grubundan biraz daha kötüydü.",
+    "d": "Katılımcılar günde iki kez 500 mg takviye ya da aynı görünümde etkisiz hap aldı. Takviye, hücrelerin enerji için kullandığı NAD molekülünü beklendiği gibi artırdı. Buna rağmen belirti puanlarında plasebo lehine 2,72 puan fark oluştu, beyin görüntülemelerinde de yarar görülmedi. Çalışma JAMA'da yayımlandı.",
+    "w": "Küçük çalışmalar umut vermişti; araştırmacılar şimdi hastalara bu takviyeleri kontrollü çalışmalar dışında kullanmamalarını öneriyor. Fark, hastalar için anlamlı sayılan düzeyin altında ve sonuç başka hastalıklar hakkında bir şey söylemiyor."
+   },
+   "n": [
+    {
+     "v": "410",
+     "l": "çalışmaya katılan kişi"
+    },
+    {
+     "v": "52 hafta",
+     "l": "takviye kullanım süresi"
+    }
+   ]
+  },
+  {
+   "id": "20270101-tropical-clouds",
+   "t": "science",
+   "src": "SciTechDaily",
+   "url": "https://scitechdaily.com/earths-tropical-clouds-are-changing-their-daily-rhythm-and-making-global-warming-worse/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Tropical clouds are shifting to the night and adding to warming",
+    "s": "Satellite data from 2000 to 2024 show that thick, high tropical clouds now appear more often at night and less often by day.",
+    "d": "Fewer daytime clouds means less shade, while more clouds at night trap heat. The team estimates the shift adds 0.11 watts per square metre for each degree of global warming. Machine learning helped extract the clouds from older satellite records. The study was published in Nature Geoscience.",
+    "w": "Standard climate models are too coarse to capture this daily rhythm, so they may be missing part of the warming. Clouds remain the largest source of uncertainty in climate projections."
+   },
+   "tr": {
+    "t": "Tropikal bulutlar geceye kayıyor, ısınmayı artırıyor",
+    "s": "2000-2024 uydu verileri, tropiklerdeki kalın ve yüksek bulutların artık geceleri daha sık, gündüzleri daha seyrek görüldüğünü ortaya koyuyor.",
+    "d": "Gündüz bulutların azalması daha az gölge demek; gece artan bulutlar ise ısıyı tutuyor. Ekip, bu kaymanın küresel ısınmanın her derecesi için metrekareye 0,11 watt eklediğini hesaplıyor. Eski uydu kayıtlarındaki bulutları ayırt etmede makine öğrenmesinden yararlanıldı. Çalışma Nature Geoscience'ta yayımlandı.",
+    "w": "Standart iklim modelleri bu günlük ritmi yakalayamayacak kadar kaba, dolayısıyla ısınmanın bir bölümünü gözden kaçırıyor olabilirler. Bulutlar iklim tahminlerindeki en büyük belirsizlik kaynağı olmayı sürdürüyor."
+   },
+   "n": [
+    {
+     "v": "0,11 W/m²",
+     "l": "derece başına ek ısınma"
+    },
+    {
+     "v": "25 yıl",
+     "l": "incelenen uydu verisi"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pesticide-cancer",
+   "t": "science",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+   "d": "2026-12-31",
+   "en": {
+    "t": "Study flags 485 pesticide chemicals for possible breast cancer risk",
+    "s": "Researchers at the Silent Spring Institute found that 485 chemicals with warning signs for breast cancer are used in pesticide products.",
+    "d": "Only about a third are registered as active ingredients. The rest are mainly so-called inert ingredients, which get less rigorous safety testing. Chemicals were flagged if they caused mammary tumours in animals or interfered with breast-related hormone processes.",
+    "w": "The list can help regulators decide what to test first. It identifies possible hazards and does not measure how much real-world exposure raises anyone's risk. The report comes from the institute that did the research."
+   },
+   "tr": {
+    "t": "Böcek ve ot ilaçlarındaki 485 kimyasal için meme kanseri uyarısı",
+    "s": "Silent Spring Enstitüsü araştırmacıları, meme kanseri açısından uyarı işareti taşıyan 485 kimyasalın tarım ve böcek ilacı ürünlerinde kullanıldığını belirledi.",
+    "d": "Bunların yalnızca üçte biri etkin madde olarak kayıtlı. Kalanların çoğu, daha gevşek güvenlik testlerinden geçen ve \"etkisiz\" denen katkılar. Hayvanlarda meme tümörüne yol açan veya memeyle ilgili hormon süreçlerini bozan kimyasallar listeye alındı.",
+    "w": "Liste, denetçilerin önce neyi test edeceğine karar vermesine yardımcı olabilir. Ancak olası tehlikeleri gösteriyor; günlük maruziyetin riski ne kadar artırdığını ölçmüyor. Açıklama, araştırmayı yapan enstitüden geliyor."
+   },
+   "n": [
+    {
+     "v": "485",
+     "l": "işaretlenen kimyasal"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pristine-galaxy",
+   "t": "space",
+   "src": "SciTechDaily",
+   "url": "https://scitechdaily.com/astronomers-discover-a-galaxy-made-almost-entirely-of-leftovers-from-the-big-bang/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Galaxy found that is made almost entirely of Big Bang leftovers",
+    "s": "A tiny galaxy seen 1.1 billion years after the Big Bang has the lowest share of heavy elements ever measured in a galaxy.",
+    "d": "Its carbon is 11,000 times scarcer than in the Solar System, and it holds fewer than 10,000 stars. Astronomers found it by chance with the Gemini South telescope in Chile, when its gas absorbed light from a bright quasar behind it. The study was published in Nature.",
+    "w": "Such untouched gas was not expected to survive that long, and it may preserve traces of the very first stars. So far this is a single object, and its own starlight is too faint for today's telescopes."
+   },
+   "tr": {
+    "t": "Neredeyse tümüyle Büyük Patlama artığından oluşan galaksi bulundu",
+    "s": "Büyük Patlama'dan 1,1 milyar yıl sonraki hâliyle görülen küçük bir galaksi, bugüne kadar bir galakside ölçülen en düşük ağır element oranına sahip.",
+    "d": "Karbon oranı Güneş Sistemi'ndekinden 11.000 kat düşük ve 10.000'den az yıldız barındırıyor. Gökbilimciler onu Şili'deki Gemini South teleskobuyla şans eseri buldu: Galaksinin gazı, arkasındaki parlak bir kuasarın ışığını soğuruyordu. Çalışma Nature'da yayımlandı.",
+    "w": "Bu kadar el değmemiş gazın o döneme kadar kalması beklenmiyordu; gaz, ilk yıldızların izlerini taşıyor olabilir. Şimdilik elde tek bir örnek var ve galaksinin kendi yıldız ışığı bugünkü teleskoplar için fazla sönük."
+   },
+   "n": [
+    {
+     "v": "11.000 kat",
+     "l": "Güneş Sistemi'nden az karbon"
+    },
+    {
+     "v": "1,1 milyar yıl",
+     "l": "Büyük Patlama'dan sonra"
+    }
+   ]
+  },
+  {
+   "id": "20270101-starliner-fuel",
+   "t": "space",
+   "src": "NASA",
+   "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/",
+   "d": "2026-12-29",
+   "en": {
+    "t": "Starliner is being fuelled for its return to space on January 19",
+    "s": "Boeing has begun loading propellant into its Starliner spacecraft for an uncrewed test flight to the International Space Station, due no earlier than January 19.",
+    "d": "Fuelling takes several days at Kennedy Space Center, after which the capsule will be placed on an Atlas V rocket. During the flight, engineers will deliberately push the propulsion system beyond normal conditions. They will also check changes to its thermal design and helium seals.",
+    "w": "This is the first flight since the Crew Flight Test and will provide data needed to certify the spacecraft. The date could still move."
+   },
+   "tr": {
+    "t": "Starliner, 19 Ocak'taki dönüş uçuşu için yakıt alıyor",
+    "s": "Boeing, Starliner uzay aracına Uluslararası Uzay İstasyonu'na yapacağı mürettebatsız test uçuşu için yakıt yüklemeye başladı. Fırlatma en erken 19 Ocak'ta.",
+    "d": "Kennedy Uzay Merkezi'ndeki yakıt ikmali birkaç gün sürecek, ardından kapsül Atlas V roketinin üzerine yerleştirilecek. Mühendisler uçuşta itki sistemini bilerek normal koşulların ötesinde zorlayacak. Isı tasarımındaki ve helyum contalarındaki değişiklikler de sınanacak.",
+    "w": "Bu, Mürettebatlı Uçuş Testi'nden sonraki ilk uçuş ve aracın sertifikası için gereken verileri sağlayacak. Tarih yine de değişebilir."
+   },
+   "n": [
+    {
+     "v": "19 Ocak",
+     "l": "en erken fırlatma tarihi"
+    }
+   ]
+  },
+  {
+   "id": "20270101-webb-cas-a",
+   "t": "space",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+   "d": "2026-12-31",
+   "en": {
+    "t": "Webb finds clues to a star's final hours before it exploded",
+    "s": "Dust in the supernova remnant Cassiopeia A suggests the star's inner layers merged shortly before it blew up, possibly only hours earlier.",
+    "d": "The James Webb telescope mapped the dust clump by clump. Two areas turned out to have different make-ups, one mostly silica and the other mostly carbon. A third feature, nicknamed the Green Monster, formed from material the star shed before the explosion.",
+    "w": "It offers a rare look at what happens inside a massive star just before it dies. The timing is an interpretation of the debris and not a direct observation."
+   },
+   "tr": {
+    "t": "Webb, bir yıldızın patlamadan önceki son saatlerine ışık tuttu",
+    "s": "Cassiopeia A süpernova kalıntısındaki toz, yıldızın iç katmanlarının patlamadan kısa süre önce, belki yalnızca saatler önce birleştiğini düşündürüyor.",
+    "d": "James Webb teleskobu tozu küme küme haritaladı. İki bölgenin bileşimi farklı çıktı: biri çoğunlukla silika, diğeri çoğunlukla karbon. \"Yeşil Canavar\" denen üçüncü yapı ise yıldızın patlamadan önce saçtığı maddeden oluşmuş.",
+    "w": "Bulgu, büyük kütleli bir yıldızın ölmeden hemen önce içinde neler olduğuna dair ender bir bakış sunuyor. Zamanlama doğrudan gözlem değil, kalıntıların yorumlanmasına dayanıyor."
+   },
+   "n": []
+  },
+  {
+   "id": "20270101-seawater-hydrogen",
+   "t": "eng",
+   "src": "Interesting Engineering",
+   "url": "https://interestingengineering.com/energy/china-seawater-hydrogen-production-megawatt-sea-trial",
+   "d": "2026-12-31",
+   "en": {
+    "t": "Chinese trial makes hydrogen from seawater for 80 hours non-stop",
+    "s": "A system off southern China produced about 16,000 cubic metres of hydrogen from seawater without separate desalination, using offshore wind power.",
+    "d": "A thin membrane holds back liquid seawater and lets only water vapour through, which then feeds the electrolyser. The partners report a purity of at least 99.99%. The scale is more than 160 times that of China's 2023 sea trial.",
+    "w": "Skipping desalination could make hydrogen at sea simpler to produce and put remote wind farms to better use. The figures come from the project partners, 80 hours is a short test, and the report gives no cost."
+   },
+   "tr": {
+    "t": "Çin'de deniz suyundan 80 saat aralıksız hidrojen üretildi",
+    "s": "Güney Çin'deki sistem, açık deniz rüzgârından gelen elektrikle ve ayrıca tuzdan arındırma yapmadan deniz suyundan yaklaşık 16.000 metreküp hidrojen üretti.",
+    "d": "İnce bir zar sıvı deniz suyunu tutup yalnızca su buharını geçiriyor, bu buhar da elektroliz cihazını besliyor. Proje ortakları en az %99,99 saflık bildiriyor. Ölçek, Çin'in 2023'teki deniz denemesinin 160 katından büyük.",
+    "w": "Tuzdan arındırma adımının kalkması, denizde hidrojen üretimini kolaylaştırabilir ve uzak rüzgâr santrallerinden daha iyi yararlanılmasını sağlayabilir. Rakamlar proje ortaklarına ait, 80 saat kısa bir deneme ve haberde maliyet bilgisi yok."
+   },
+   "n": [
+    {
+     "v": "80 saat",
+     "l": "kesintisiz çalışma"
+    },
+    {
+     "v": "16.000 m³",
+     "l": "üretilen hidrojen"
+    }
+   ]
+  },
+  {
+   "id": "20270101-25mw-turbine",
+   "t": "eng",
+   "src": "Electrek",
+   "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Shanghai Electric unveils a 25 MW offshore wind turbine",
+    "s": "The machine is designed for deep water and typhoons. About 40 of them would make up a one-gigawatt wind farm.",
+    "d": "Its output can be set between 22 and 25 megawatts to suit local wind, and it can stand on the seabed or on a floating base. Each turbine is paired with its own energy storage to smooth out swings in power. The same factory's 2019 prototype was rated at 8 megawatts.",
+    "w": "Bigger turbines mean fewer foundations and less installation work for the same power. The design has not yet run at sea: it must first pass grid and performance tests, and no installation date has been given."
+   },
+   "tr": {
+    "t": "Shanghai Electric 25 MW'lık açık deniz rüzgâr türbinini tanıttı",
+    "s": "Türbin derin sular ve tayfunlar için tasarlandı. Yaklaşık 40 tanesi 1 gigavatlık bir rüzgâr santrali oluşturuyor.",
+    "d": "Gücü yerel rüzgâra göre 22 ile 25 megavat arasında ayarlanabiliyor; deniz tabanına da yüzer platforma da kurulabiliyor. Her türbin, güç dalgalanmalarını yumuşatmak için kendi enerji deposuyla eşleştiriliyor. Aynı fabrikanın 2019'daki prototipi 8 megavattı.",
+    "w": "Daha büyük türbin, aynı güç için daha az temel ve daha az kurulum işi demek. Tasarım henüz denizde çalışmadı: önce şebeke ve performans testlerinden geçmesi gerekiyor, kurulum tarihi de açıklanmadı."
+   },
+   "n": [
+    {
+     "v": "25 MW",
+     "l": "en yüksek güç"
+    },
+    {
+     "v": "40",
+     "l": "1 GW için gereken türbin"
+    }
+   ]
+  },
+  {
+   "id": "20270101-catl-cold-lab",
+   "t": "eng",
+   "src": "Interesting Engineering",
+   "url": "https://interestingengineering.com/transportation/catl-battery-testing-facility-winter-conditions",
+   "d": "2026-12-31",
+   "en": {
+    "t": "CATL builds a lab that puts car batteries through −50 °C and gales",
+    "s": "The Chinese battery maker's new facility recreates extreme cold together with strong wind, to show how electric car batteries behave in real winter driving.",
+    "d": "Air flowing past a moving car draws heat from the battery, so testing at a low temperature alone can mislead. CATL says it keeps the battery within 3 °C of the target temperature and improves test accuracy by more than 67%. China's own winter range test is run at about −7 °C.",
+    "w": "Better tests could lead to more honest winter range figures. The numbers are the company's own and concern test accuracy; they do not mean batteries will last longer."
+   },
+   "tr": {
+    "t": "CATL, araç bataryalarını −50 °C'de ve fırtınada sınayan tesis kurdu",
+    "s": "Çinli batarya üreticisinin yeni tesisi, aşırı soğuğu güçlü rüzgârla birlikte canlandırarak elektrikli araç bataryalarının gerçek kış sürüşünde nasıl davrandığını gösteriyor.",
+    "d": "Hareket hâlindeki araca çarpan hava bataryadan ısı çeker; bu yüzden yalnızca düşük sıcaklıkta test yapmak yanıltıcı olabilir. CATL, batarya sıcaklığını hedefin en fazla 3 °C uzağında tuttuğunu ve test doğruluğunu %67'den fazla artırdığını söylüyor. Çin'in kış menzili testi ise yaklaşık −7 °C'de yapılıyor.",
+    "w": "Daha iyi testler, daha gerçekçi kış menzili değerleri sağlayabilir. Rakamlar şirkete ait ve test doğruluğuyla ilgili; bataryaların daha uzun dayanacağı anlamına gelmiyor."
+   },
+   "n": [
+    {
+     "v": "−50 °C",
+     "l": "canlandırılan en düşük sıcaklık"
+    }
+   ]
+  },
+  {
+   "id": "20270101-github-actions",
+   "t": "code",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "d": "2026-12-31",
+   "en": {
+    "t": "GitHub rushes to fix a flaw in Actions",
+    "s": "The flaw could have let an attacker compromise certain GitHub Actions workflows. GitHub says it is patched and users need to do nothing.",
+    "d": "The problem was in the system that controls Actions, GitHub's service for building, testing and publishing code automatically. Jobs were delayed on December 30 while the fix went out, and the service is now running normally. GitHub promises a detailed report but has given no date.",
+    "w": "Many projects publish software straight from Actions, so a compromise there could spread to their users. GitHub calls the issue potential and has not said whether anyone exploited it."
+   },
+   "tr": {
+    "t": "GitHub, Actions'taki güvenlik açığını aceleyle kapattı",
+    "s": "Açık, bir saldırganın bazı GitHub Actions iş akışlarını ele geçirmesine yol açabilirdi. GitHub, açığın kapatıldığını ve kullanıcıların bir şey yapmasına gerek olmadığını söylüyor.",
+    "d": "Sorun, kodu otomatik derleyen, test eden ve yayımlayan Actions hizmetini yöneten sistemdeydi. Düzeltme yüklenirken 30 Aralık'ta işler gecikti; hizmet artık normal çalışıyor. GitHub ayrıntılı bir rapor sözü verdi ama tarih belirtmedi.",
+    "w": "Birçok proje yazılımını doğrudan Actions üzerinden yayımlıyor; buradaki bir sızma kullanıcılara kadar ulaşabilir. GitHub sorunu \"olası\" diye niteliyor ve açığın kullanılıp kullanılmadığını belirtmedi."
+   },
+   "n": []
+  },
+  {
+   "id": "20270101-ladybird-windows",
+   "t": "code",
+   "src": "Ladybird",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "d": "2026-12-30",
+   "en": {
+    "t": "The independent Ladybird browser arrives on Windows",
+    "s": "An early test version is now available for Windows, alongside macOS and Linux. It came sooner than planned because many users asked for it.",
+    "d": "It is a native Windows program that uses the same engine as the other versions. Pages are drawn with Direct3D, video is decoded on the graphics chip, and web content runs in a sandbox. Updates install automatically. Only x64 PCs are supported for now.",
+    "w": "Ladybird is developed with money from sponsors and donors. This is an alpha: the team makes no promises about security, so it is not ready to be your everyday browser."
+   },
+   "tr": {
+    "t": "Bağımsız tarayıcı Ladybird Windows'a geldi",
+    "s": "Erken test sürümü artık macOS ve Linux'un yanında Windows'ta da kullanılabiliyor. Çok sayıda kullanıcı istediği için planlanandan önce çıktı.",
+    "d": "Program Windows için yerel olarak derlendi ve diğer sürümlerle aynı motoru kullanıyor. Sayfalar Direct3D ile çiziliyor, video ekran kartında çözülüyor, web içeriği yalıtılmış bir alanda çalışıyor. Güncellemeler otomatik kuruluyor. Şimdilik yalnızca x64 bilgisayarlar destekleniyor.",
+    "w": "Ladybird, sponsorların ve bağışçıların desteğiyle geliştiriliyor. Bu bir alfa sürümü: ekip güvenlik konusunda söz vermiyor, yani günlük tarayıcınız olmaya henüz hazır değil."
+   },
+   "n": [
+    {
+     "v": "2026.53.0",
+     "l": "ilk Windows sürümü"
+    }
+   ]
+  },
+  {
+   "id": "20270101-apache-breach",
+   "t": "code",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "d": "2026-12-30",
+   "en": {
+    "t": "Apache Software Foundation breached through a public demo",
+    "s": "An intruder got into some internal systems, backups and stored credentials through an online demo of the identity tool Apache Syncope.",
+    "d": "The demo gave visitors administrator access, and a connector enabled by default let administrators run commands on the server. The breach was identified on December 8. Apache took the demo offline, replaced credentials that may have been exposed and released Syncope 4.1.5 and 4.2.0.",
+    "w": "The foundation hosts many widely used open source projects, though it does not believe any source code or releases were affected. Syncope administrators should upgrade and also remove the ConnId CMD connector file by hand."
+   },
+   "tr": {
+    "t": "Apache Yazılım Vakfı'na herkese açık bir demo üzerinden sızıldı",
+    "s": "Bir saldırgan, Apache Syncope adlı kimlik yönetimi aracının çevrimiçi demosu üzerinden bazı iç sistemlere, yedeklere ve kayıtlı kimlik bilgilerine ulaştı.",
+    "d": "Demo, ziyaretçilere yönetici yetkisi veriyordu; varsayılan olarak açık gelen bir bağlayıcı da yöneticilerin sunucuda komut çalıştırmasına izin veriyordu. Sızma 8 Aralık'ta belirlendi. Apache demoyu kapattı, açığa çıkmış olabilecek kimlik bilgilerini yeniledi ve Syncope 4.1.5 ile 4.2.0'ı yayımladı.",
+    "w": "Vakıf, yaygın kullanılan birçok açık kaynak projeye ev sahipliği yapıyor; ancak hiçbir kaynak kodunun veya sürümün etkilenmediğini düşünüyor. Syncope yöneticilerinin güncelleme yapması ve ConnId CMD bağlayıcı dosyasını elle silmesi gerekiyor."
+   },
+   "n": [
+    {
+     "v": "CVE-2026-149407",
+     "l": "açığın kimliği"
+    }
+   ]
+  }
+ ]
+}
