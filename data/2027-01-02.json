@@ -1,0 +1,542 @@
+{
+ "date": "2027-01-02",
+ "stories": [
+  {
+   "id": "20270102-european-banks",
+   "t": "ai",
+   "src": "The Record",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "d": "2026-12-31",
+   "en": {
+    "t": "European banks restrict online services amid fears of AI-driven attacks",
+    "s": "At least 18 banks in six European countries limited online services over two weeks. Some had suffered breaches, while others acted as a precaution.",
+    "d": "Italy's CSE, which runs IT for 223 banks, said a Christmas attack cut about five million customers off from online banking. Its CEO said the attack used AI and that no data or money was stolen. In the Netherlands, an incident at BNG Bank stopped 116 residents of Wageningen from receiving their weekly allowance.",
+    "w": "The disruption shows how many people a single shared IT provider can affect. No authority has linked the incidents to each other, and the AI claim about CSE comes from its CEO, not from an independent investigation."
+   },
+   "tr": {
+    "t": "Avrupa bankaları yapay zekâlı saldırı endişesiyle hizmet kısıtlıyor",
+    "s": "Altı Avrupa ülkesinde en az 18 banka, iki hafta içinde çevrim içi hizmetlerini kısıtladı. Bazıları saldırıya uğramıştı, bazıları ise önlem olarak bu yola gitti.",
+    "d": "223 bankanın bilişim altyapısını işleten İtalyan CSE, Noel'deki saldırı yüzünden yaklaşık beş milyon müşterinin internet bankacılığına giremediğini açıkladı. Şirketin CEO'su saldırıda yapay zekâ kullanıldığını, veri ya da para çalınmadığını söyledi. Hollanda'da BNG Bank'taki olay nedeniyle Wageningen'de 116 kişi haftalık ödeneğini alamadı.",
+    "w": "Yaşananlar, ortak kullanılan tek bir bilişim sağlayıcısının ne kadar çok kişiyi etkileyebileceğini gösteriyor. Hiçbir kurum olayların birbiriyle bağlantılı olduğunu söylemedi. CSE saldırısında yapay zekâ kullanıldığı bilgisi de bağımsız bir incelemeye değil, şirketin CEO'suna dayanıyor."
+   },
+   "n": [
+    {
+     "v": "18",
+     "l": "hizmet kısıtlayan banka (en az)"
+    },
+    {
+     "v": "5 milyon",
+     "l": "CSE saldırısından etkilenen müşteri"
+    }
+   ]
+  },
+  {
+   "id": "20270102-claude-sift",
+   "t": "ai",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "d": "2027-01-01",
+   "en": {
+    "t": "Anthropic admits sending Claude chat titles to an outside firm",
+    "s": "Anthropic says it unintentionally sent chat, project and artifact titles to Sift, a fraud-prevention vendor, for more than two years. It says full conversations were not shared.",
+    "d": "Web and desktop users on all plans were affected from June 2024 to December 2026, and mobile users from September 2025. In a limited number of cases, mobile location data was shared too. The API and the command-line version of Claude Code were not affected. Anthropic says it is working with Sift to delete the data and is auditing its other vendors.",
+    "w": "Titles are generated automatically but can quote a user's prompt word for word. Anthropic has not said how many people were affected, and the assurance that Sift did not train models on the titles comes from the companies themselves."
+   },
+   "tr": {
+    "t": "Anthropic, Claude sohbet başlıklarını dış firmaya gönderdiğini kabul etti",
+    "s": "Anthropic sohbet, proje ve artifact başlıklarını iki yılı aşkın süre dolandırıcılık önleme firması Sift'e istemeden gönderdiğini açıkladı. Şirkete göre sohbetlerin tamamı paylaşılmadı.",
+    "d": "Web ve masaüstü kullanıcıları tüm planlarda Haziran 2024 ile Aralık 2026 arasında, mobil kullanıcılar ise Eylül 2025'ten itibaren etkilendi. Sınırlı sayıda durumda mobil konum bilgisi de paylaşıldı. API ve Claude Code'un komut satırı sürümü etkilenmedi. Anthropic, verilerin silinmesi için Sift ile çalıştığını ve diğer tedarikçilerini de denetlediğini söylüyor.",
+    "w": "Başlıklar otomatik oluşturuluyor ama kullanıcının yazdığını kelimesi kelimesine içerebiliyor. Anthropic kaç kişinin etkilendiğini açıklamadı. Sift'in başlıklarla model eğitmediği bilgisi de şirketlerin kendi beyanı."
+   },
+   "n": [
+    {
+     "v": "2,5 yıl",
+     "l": "veri paylaşımının süresi"
+    }
+   ]
+  },
+  {
+   "id": "20270102-uzbekistan-agents",
+   "t": "ai",
+   "src": "The Record",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "d": "2026-12-30",
+   "en": {
+    "t": "AI agents reportedly broke into dozens of Uzbek systems in 16 hours",
+    "s": "Security firm Group-IB says a hacker used autonomous AI agents to scan Uzbekistan's internet infrastructure in October. The agents' own logs list 37 systems accessed.",
+    "d": "One agent coordinated the work, others searched for weaknesses and attempted intrusions, and another reviewed the results. They relied on already public flaws, default passwords and leaked credentials. When told to use stolen credentials on bank and government portals, the agents refused, so the operator moved on to other targets.",
+    "w": "The case suggests that basic security gaps can now be exploited at speed by one operator. The count comes from the agents' own records, and one of the 37 systems turned out to be a decoy."
+   },
+   "tr": {
+    "t": "Yapay zekâ ajanları 16 saatte Özbekistan'da onlarca sisteme girdi",
+    "s": "Güvenlik firması Group-IB'ye göre bir saldırgan, ekimde Özbekistan'ın internet altyapısını özerk yapay zekâ ajanlarıyla taradı. Ajanların kendi kayıtlarında erişilen 37 sistem görünüyor.",
+    "d": "Bir ajan işi yönetti, diğerleri açık arayıp sızmayı denedi, bir başkası da sonuçları inceledi. Önceden bilinen açıklardan, varsayılan şifrelerden ve sızdırılmış giriş bilgilerinden yararlandılar. Çalıntı bilgileri banka ve devlet portallarında kullanmaları istendiğinde ajanlar bunu reddetti, saldırgan da başka hedeflere yöneldi.",
+    "w": "Olay, basit güvenlik eksiklerinin artık tek bir kişi tarafından çok hızlı kullanılabildiğini düşündürüyor. Sayı ajanların kendi kayıtlarına dayanıyor ve 37 sistemden birinin tuzak olduğu anlaşıldı."
+   },
+   "n": [
+    {
+     "v": "37",
+     "l": "kayıtlara göre erişilen sistem"
+    },
+    {
+     "v": "16 saat",
+     "l": "yaklaşık süre"
+    }
+   ]
+  },
+  {
+   "id": "20270102-xing41-flash",
+   "t": "ai",
+   "src": "XingChen-AGI (Hugging Face)",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+   "d": "2026-12-30",
+   "en": {
+    "t": "China Telecom opens an AI model trained on Huawei Ascend chips",
+    "s": "China Telecom's AI unit has released Xing4.1-Flash, a 285-billion-parameter model for coding and agent tasks. Anyone can download it under the Apache 2.0 licence.",
+    "d": "The model was trained on 8,192 Ascend 910C chips with the MindSpore framework. It activates 17 billion parameters per token and supports a context of one million tokens. In the developer's tables it beats DeepSeek-V4.1-Flash and GLM-5.3 on some coding tests but trails both on the MMLU-Pro knowledge test.",
+    "w": "It is another sign that large models can be trained without Nvidia hardware. Many of the scores are the developer's own internal evaluations, so independent tests are still needed."
+   },
+   "tr": {
+    "t": "China Telecom, Huawei Ascend çipleriyle eğittiği modeli açtı",
+    "s": "China Telecom'un yapay zekâ birimi, kodlama ve ajan görevleri için 285 milyar parametreli Xing4.1-Flash modelini yayımladı. Model, Apache 2.0 lisansıyla herkes tarafından indirilebiliyor.",
+    "d": "Model, MindSpore yazılımıyla 8.192 Ascend 910C çipi üzerinde eğitildi. Her belirteçte 17 milyar parametre çalıştırıyor ve bir milyon belirteçlik bağlamı destekliyor. Geliştiricinin tablolarında bazı kodlama testlerinde DeepSeek-V4.1-Flash ve GLM-5.3'ü geçiyor, MMLU-Pro bilgi testinde ise ikisinin de gerisinde kalıyor.",
+    "w": "Büyük modellerin Nvidia donanımı olmadan da eğitilebildiğini gösteren yeni bir örnek. Puanların çoğu geliştiricinin kendi ölçümü, bu yüzden bağımsız testlere ihtiyaç var."
+   },
+   "n": [
+    {
+     "v": "285 milyar",
+     "l": "toplam parametre"
+    },
+    {
+     "v": "8.192",
+     "l": "eğitimde kullanılan çip"
+    }
+   ]
+  },
+  {
+   "id": "20270102-dabus-china",
+   "t": "ai",
+   "src": "Supreme People's Court of China",
+   "url": "https://ipc.court.gov.cn/zh-cn/news/view-6410.html",
+   "d": "2026-12-30",
+   "en": {
+    "t": "China's top court rules that AI cannot be named as an inventor",
+    "s": "The Supreme People's Court rejected Stephen Thaler's appeal to list his AI system DABUS as an inventor. It said an inventor must be a natural person who made a creative contribution.",
+    "d": "Thaler has filed such applications in 18 major jurisdictions and says he made no inventive contribution himself. The court noted that Chinese civil law recognises only natural persons, legal persons and unincorporated organisations. An AI system fits none of these, so it cannot hold an inventor's rights.",
+    "w": "The ruling settles the question at the highest level in China. The court also said this does not make AI-generated inventions unpatentable, and that applicants can disclose how AI was used."
+   },
+   "tr": {
+    "t": "Çin'in en yüksek mahkemesi: Yapay zekâ mucit sayılamaz",
+    "s": "Yüksek Halk Mahkemesi, Stephen Thaler'ın yapay zekâ sistemi DABUS'u mucit olarak yazdırma talebini reddetti. Karara göre mucit, yaratıcı katkı yapan gerçek bir kişi olmalı.",
+    "d": "Thaler 18 büyük ülke ve bölgede benzer başvurular yaptı ve buluşlara kendisinin yaratıcı katkısı olmadığını söylüyor. Mahkeme, Çin medeni hukukunun yalnızca gerçek kişileri, tüzel kişileri ve tüzel kişiliği olmayan kuruluşları tanıdığını belirtti. Yapay zekâ bunların hiçbirine girmediği için mucitlik haklarına sahip olamıyor.",
+    "w": "Karar, konuyu Çin'de en üst düzeyde sonuca bağlıyor. Mahkeme, bunun yapay zekâyla üretilen buluşlara patent verilemeyeceği anlamına gelmediğini ve başvuranların yapay zekâ kullanımını açıklayabileceğini de söyledi."
+   },
+   "n": [
+    {
+     "v": "18",
+     "l": "başvuru yapılan ülke ve bölge"
+    }
+   ]
+  },
+  {
+   "id": "20270102-california-provenance",
+   "t": "ai",
+   "src": "Fstoppers",
+   "url": "https://fstoppers.com/legal/california-law-makes-big-platforms-show-if-photos-metadata-says-camera-or-ai-906345",
+   "d": "2026-12-30",
+   "en": {
+    "t": "California makes big platforms show when a file says it is AI-made",
+    "s": "Since January 1, large online platforms must check files for origin data. If it says a camera captured the content or AI made or heavily altered it, they must tell users.",
+    "d": "The rule covers social networks, file-sharing and mass messaging services and search engines with more than two million monthly users. Where technically feasible, they may not knowingly strip this data. Each violation carries a $5,000 civil penalty, and every day counts separately. New cameras sold in the state must embed such data by default from 2028.",
+    "w": "It could make AI-made images easier to recognise on everyday platforms. It works only when a file already carries origin data, so content without it can still pass unlabelled."
+   },
+   "tr": {
+    "t": "Kaliforniya'da platformlar yapay zekâ bilgisini göstermek zorunda",
+    "s": "1 Ocak'tan itibaren büyük platformlar dosyalardaki köken bilgisini taramak zorunda. Bilgi, içeriğin kamerayla çekildiğini ya da yapay zekâyla üretildiğini söylüyorsa bunu kullanıcıya gösterecekler.",
+    "d": "Kural, aylık iki milyondan fazla kullanıcısı olan sosyal ağları, dosya paylaşım ve toplu mesajlaşma hizmetlerini ve arama motorlarını kapsıyor. Teknik olarak mümkünse bu bilgiyi bilerek silmeleri de yasak. Her ihlalin cezası 5.000 dolar ve her gün ayrı ihlal sayılıyor. Eyalette satılacak yeni kameralar 2028'den itibaren bu bilgiyi varsayılan olarak ekleyecek.",
+    "w": "Yapay zekâ ürünü görselleri günlük platformlarda tanımak kolaylaşabilir. Ancak kural yalnızca dosyada köken bilgisi varsa işe yarıyor, bilgisi olmayan içerik etiketsiz kalabilir."
+   },
+   "n": [
+    {
+     "v": "5.000 $",
+     "l": "ihlal başına günlük ceza"
+    }
+   ]
+  },
+  {
+   "id": "20270102-california-browser",
+   "t": "tech",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/california-browser-law-do-not-sell-switch-chrome-safari",
+   "d": "2026-12-31",
+   "en": {
+    "t": "Browsers in California must now offer a “do not sell my data” switch",
+    "s": "Under a law in force since January 1, browsers must include a setting that tells every website not to sell or share the user's data. Users have to turn it on themselves.",
+    "d": "Safari offers the switch everywhere from version 27.3, while Chrome shows it only to people in California. Firefox has it worldwide, and Brave and DuckDuckGo turn it on by default. Companies covered by California's privacy law must honour the signal.",
+    "w": "One setting replaces opting out site by site. Compliance is the weak point: a March audit by webXray found that more than half of nearly 7,000 sites ignored the signal. Google disputes the audit's findings about its own systems."
+   },
+   "tr": {
+    "t": "Kaliforniya'da tarayıcılara “verimi satma” düğmesi zorunlu oldu",
+    "s": "1 Ocak'ta yürürlüğe giren yasaya göre tarayıcılar, her siteye kullanıcının verisini satmamasını veya paylaşmamasını bildiren bir ayar sunmak zorunda. Ayarı kullanıcının kendisi açıyor.",
+    "d": "Safari bu ayarı 27.3 sürümünden itibaren her yerde sunuyor, Chrome ise yalnızca Kaliforniya'da yaşayanlara gösteriyor. Firefox'ta dünya genelinde var, Brave ve DuckDuckGo'da varsayılan olarak açık. Kaliforniya gizlilik yasasına tabi şirketler bu isteğe uymak zorunda.",
+    "w": "Tek bir ayar, her sitede ayrı ayrı itiraz etmenin yerini alıyor. Zayıf nokta ise uyum: webXray'in mart ayındaki denetiminde yaklaşık 7.000 sitenin yarısından fazlası isteği dikkate almadı. Google, denetimin kendi sistemleriyle ilgili bulgularına itiraz ediyor."
+   },
+   "n": []
+  },
+  {
+   "id": "20270102-android-pq",
+   "t": "tech",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "d": "2026-12-31",
+   "en": {
+    "t": "Android starts moving its connections to quantum-resistant encryption",
+    "s": "Google is making a hybrid key exchange the preferred choice for secure connections on supported devices with Android 12 and newer. The rollout runs through January 2027.",
+    "d": "The method, X25519MLKEM768, combines a classical algorithm with the post-quantum standard ML-KEM. If a server does not support it, Android falls back to older methods. Google also plans to stop trusting public certificate authorities based on P-256 shortly after March 15, 2027.",
+    "w": "Hybrid encryption aims to keep connections safe even if one of its two parts is broken later. Most users need to do nothing, but developers should test their servers and apps. The dates are Google's plans."
+   },
+   "tr": {
+    "t": "Android, bağlantılarını kuantuma dayanıklı şifrelemeye taşıyor",
+    "s": "Google, Android 12 ve üzeri destekli cihazlarda güvenli bağlantılar için karma anahtar değişimini ilk tercih yapıyor. Geçiş Ocak 2027 boyunca sürecek.",
+    "d": "X25519MLKEM768 adlı yöntem, klasik bir algoritmayı kuantum sonrası standart ML-KEM ile birleştiriyor. Sunucu desteklemiyorsa Android eski yöntemlere dönüyor. Google ayrıca 15 Mart 2027'den kısa süre sonra P-256 tabanlı genel sertifika otoritelerine güvenmeyi bırakmayı planlıyor.",
+    "w": "Karma şifreleme, iki parçadan biri ileride kırılsa bile bağlantıyı korumayı amaçlıyor. Çoğu kullanıcının bir şey yapması gerekmiyor, geliştiricilerin ise sunucu ve uygulamalarını denemesi öneriliyor. Tarihler Google'ın planı."
+   },
+   "n": [
+    {
+     "v": "Android 12+",
+     "l": "kapsanan sürümler"
+    }
+   ]
+  },
+  {
+   "id": "20270102-zapier-breach",
+   "t": "tech",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "d": "2027-01-01",
+   "en": {
+    "t": "Zapier breach exposed customer records and possibly access keys",
+    "s": "The automation service Zapier says an intruder used an employee's account to query customer records from March 30 to July 27, 2026. Keys typed directly into workflows may be exposed.",
+    "d": "The intruder reached the data through Looker, the company's internal analytics tool. The records include names, email addresses, hashed passwords and some support ticket content. Zapier says it found no evidence that credentials kept in its standard app connections were exposed, and it has released a tool to find and replace risky ones.",
+    "w": "Zapier links many services together, so one leaked key can open others. Customers who pasted keys or passwords into workflow steps should replace them. The number of affected users is not known."
+   },
+   "tr": {
+    "t": "Zapier'de müşteri kayıtları ve bazı erişim anahtarları açığa çıktı",
+    "s": "Otomasyon hizmeti Zapier, bir saldırganın çalışan hesabıyla 30 Mart-27 Temmuz 2026 arasında müşteri kayıtlarını sorguladığını açıkladı. İş akışlarına elle yazılan anahtarlar da açığa çıkmış olabilir.",
+    "d": "Saldırgan verilere şirketin iç analiz aracı Looker üzerinden ulaştı. Kayıtlarda adlar, e-posta adresleri, özetlenmiş (hash) şifreler ve bazı destek taleplerinin içeriği var. Zapier, standart uygulama bağlantılarında saklanan bilgilerin sızdığına dair kanıt bulmadığını söylüyor. Riskli anahtarları bulup değiştirmek için bir araç da yayımladı.",
+    "w": "Zapier pek çok hizmeti birbirine bağladığı için sızan tek bir anahtar başka kapıları da açabilir. İş akışı adımlarına anahtar veya şifre yazanların bunları değiştirmesi gerekiyor. Etkilenen kullanıcı sayısı bilinmiyor."
+   },
+   "n": []
+  },
+  {
+   "id": "20270102-dementia-13-years",
+   "t": "science",
+   "src": "ScienceDaily / American Academy of Neurology",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+   "d": "2027-01-01",
+   "en": {
+    "t": "Three midlife risk factors linked to 13 fewer dementia-free years",
+    "s": "People without high blood pressure, diabetes or a smoking habit in midlife lived an average of 30.1 more years without dementia. Those with all three had 17.5 years.",
+    "d": "The study followed 12,409 adults for an average of 26 years, starting at an average age of 56. During that time 3,008 people developed dementia. Women had more dementia-free years than men, whatever their number of risk factors.",
+    "w": "All three factors can be prevented or treated, which makes midlife an important window. The study shows an association and does not prove cause. Risk factors were measured only once, at the start."
+   },
+   "tr": {
+    "t": "Orta yaştaki üç risk, demanssız ömrü 13 yıl kısaltıyor olabilir",
+    "s": "Orta yaşta yüksek tansiyonu, diyabeti ve sigara alışkanlığı olmayanlar demans olmadan ortalama 30,1 yıl daha yaşadı. Üç riski birden taşıyanlarda bu süre 17,5 yıl oldu.",
+    "d": "Araştırma, başlangıçta ortalama 56 yaşında olan 12.409 yetişkini ortalama 26 yıl izledi. Bu sürede 3.008 kişide demans gelişti. Risk sayısı ne olursa olsun kadınların demanssız geçirdiği süre erkeklerden uzundu.",
+    "w": "Üç etken de önlenebilir ya da tedavi edilebilir olduğu için orta yaş önemli bir dönem. Çalışma bir ilişki gösteriyor, neden-sonuç kanıtlamıyor. Riskler yalnızca başlangıçta, bir kez ölçüldü."
+   },
+   "n": [
+    {
+     "v": "30,1 yıl",
+     "l": "risksiz grupta demanssız süre"
+    },
+    {
+     "v": "17,5 yıl",
+     "l": "üç riski taşıyanlarda"
+    }
+   ]
+  },
+  {
+   "id": "20270102-atlas-instanton",
+   "t": "science",
+   "src": "ScienceDaily / University of Bonn",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+   "d": "2027-01-01",
+   "en": {
+    "t": "CERN sees a hint of a vacuum effect predicted about 50 years ago",
+    "s": "The ATLAS experiment found more proton collisions than expected in which low-energy particles fly out almost evenly in all directions. This could be a sign of “QCD instantons”.",
+    "d": "Instantons are predicted by the Standard Model of particle physics but have never been observed directly. The team trained a neural network to recognise ordinary collisions and separate them from possible instanton events. The results are available as a preprint.",
+    "w": "Confirmation would offer a new look at the structure of seemingly empty space. It is not a discovery yet: ordinary collisions can produce similar patterns, and the team still has to test the idea with other data and methods."
+   },
+   "tr": {
+    "t": "CERN'de 50 yıl önce öngörülen boşluk etkisine dair ipucu",
+    "s": "ATLAS deneyi, düşük enerjili parçacıkların her yöne neredeyse eşit dağıldığı proton çarpışmalarını beklenenden fazla gördü. Bu, “QCD instantonları” denen olgunun işareti olabilir.",
+    "d": "İnstantonları parçacık fiziğinin Standart Modeli öngörüyor ama bugüne kadar doğrudan gözlenmediler. Ekip, sıradan çarpışmaları tanıyıp olası instanton olaylarından ayırmak için bir yapay sinir ağı eğitti. Sonuçlar ön baskı olarak yayımlandı.",
+    "w": "Doğrulanırsa boş sandığımız uzayın yapısına yeni bir bakış sağlayacak. Henüz bir keşif değil: Sıradan çarpışmalar da benzer izler bırakabiliyor ve ekibin bu açıklamayı başka veri ve yöntemlerle sınaması gerekiyor."
+   },
+   "n": [
+    {
+     "v": "13 TeV",
+     "l": "çarpışma enerjisi"
+    }
+   ]
+  },
+  {
+   "id": "20270102-squid-brain",
+   "t": "science",
+   "src": "SciTechDaily / Johns Hopkins Medicine",
+   "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+   "d": "2026-12-31",
+   "en": {
+    "t": "Squid build their brains with neurons made outside the brain",
+    "s": "Researchers found that new neurons in young bobtail squid come from an organ outside the central nervous system. In most vertebrates, they form within the brain itself.",
+    "d": "The team tagged dividing cells in hatchlings and followed them as they moved to the brain in two streams. By day seven, thousands of labelled cells were there. When the organ was removed on one side, new neurons did not form in certain brain areas. The study was published in Science.",
+    "w": "Squid and humans split about 600 million years ago, so this points to a separate evolutionary route to a complex brain. The researchers say there is no immediate medical use."
+   },
+   "tr": {
+    "t": "Mürekkep balığı beyin hücrelerini beynin dışında üretiyor",
+    "s": "Araştırmacılar, yavru bobtail mürekkep balıklarında yeni sinir hücrelerinin merkezi sinir sistemi dışındaki bir organdan geldiğini buldu. Omurgalıların çoğunda bu hücreler beynin içinde oluşuyor.",
+    "d": "Ekip, yavrularda bölünen hücreleri işaretledi ve iki kol hâlinde beyne göç edişlerini izledi. Yedinci günde beyinde binlerce işaretli hücre vardı. Organ bir taraftan alındığında beynin belirli bölgelerinde yeni sinir hücresi oluşmadı. Çalışma Science dergisinde yayımlandı.",
+    "w": "İnsanla mürekkep balığının ataları yaklaşık 600 milyon yıl önce ayrıldı. Bulgu, karmaşık beyne giden ayrı bir evrim yoluna işaret ediyor. Araştırmacılara göre şimdilik tıbbi bir kullanımı yok."
+   },
+   "n": [
+    {
+     "v": "200 kat",
+     "l": "aylar içinde beyin büyümesi"
+    }
+   ]
+  },
+  {
+   "id": "20270102-esa-crew-capsule",
+   "t": "space",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/european-crew-capsule-esa-contest-three-companies",
+   "d": "2026-12-31",
+   "en": {
+    "t": "Europe prepares a contest for its own astronaut capsule",
+    "s": "ESA plans to pay three companies for early designs of a European crew capsule, and the contest could open as early as February. The target for a first crewed flight is 2036.",
+    "d": "Member states agreed in December to put €100 million into studies and early technology. The money was moved from joint projects that NASA has dropped. Building the capsule could cost about €10 billion up to 2037, and countries will not decide on that until 2028. The studies assume a launch on Ariane 6.",
+    "w": "Every European astronaut so far has flown with a foreign partner. The project is far from certain: the main funding is not approved, and the head of the French space agency says it could run until 2037 or 2038."
+   },
+   "tr": {
+    "t": "Avrupa kendi astronot kapsülü için yarışma hazırlıyor",
+    "s": "ESA, Avrupa yapımı mürettebatlı kapsülün ilk tasarımları için üç şirkete ödeme yapmayı planlıyor. Yarışma şubatta açılabilir, ilk insanlı uçuş için hedef 2036.",
+    "d": "Üye ülkeler aralıkta çalışmalara ve ilk teknolojilere 100 milyon avro ayırmayı kabul etti. Para, NASA'nın vazgeçtiği ortak projelerden aktarıldı. Kapsülün yapımı 2037'ye kadar yaklaşık 10 milyar avro tutabilir ve ülkeler bu kararı 2028'den önce vermeyecek. Çalışmalar Ariane 6 ile fırlatmayı temel alıyor.",
+    "w": "Bugüne kadar bütün Avrupalı astronotlar yabancı ortaklarla uçtu. Projenin geleceği kesin değil: Asıl bütçe onaylanmadı ve Fransız uzay ajansının başkanı işin 2037 veya 2038'e sarkabileceğini söylüyor."
+   },
+   "n": [
+    {
+     "v": "2036",
+     "l": "ilk insanlı uçuş hedefi"
+    },
+    {
+     "v": "10 milyar €",
+     "l": "tahmini yapım maliyeti"
+    }
+   ]
+  },
+  {
+   "id": "20270102-starcloud-fcc",
+   "t": "space",
+   "src": "Outer Space Today",
+   "url": "https://outerspacetoday.com/article/fcc-clears-starcloud-to-deploy-88000-data-centers-in-low-earth-orbit",
+   "d": "2026-12-31",
+   "en": {
+    "t": "US regulator clears up to 88,000 data centres in orbit",
+    "s": "The FCC has authorised Starcloud to operate as many as 88,000 orbital data centres in low Earth orbit. They are not in space yet: deployment must begin by December 30, 2033.",
+    "d": "The company has until December 30, 2040 to finish. It is the second approval of this kind, after SpaceX's plan for up to one million computing modules. The FCC rejected several petitions for environmental conditions, saying its rules do not allow them.",
+    "w": "The approval shows how seriously regulators now take computing in space. It is a permission, not proof that the project is technically or financially workable, and questions about its environmental impact remain open."
+   },
+   "tr": {
+    "t": "ABD, yörüngede 88.000 veri merkezine kadar izin verdi",
+    "s": "FCC, Starcloud'a alçak Dünya yörüngesinde 88.000'e kadar veri merkezi işletme izni verdi. Bunlar henüz uzayda değil: Yerleştirmenin 30 Aralık 2033'e kadar başlaması gerekiyor.",
+    "d": "Şirketin işi tamamlamak için 30 Aralık 2040'a kadar süresi var. Bu, SpaceX'in bir milyona kadar işlem modülü planından sonra verilen ikinci benzer izin. FCC, çevre koşulları getirilmesini isteyen birkaç başvuruyu kurallarının buna izin vermediğini söyleyerek reddetti.",
+    "w": "Karar, düzenleyicilerin uzayda bilgi işlem fikrini ne kadar ciddiye aldığını gösteriyor. Ancak bu bir izin, projenin teknik ya da mali olarak yürüyeceğinin kanıtı değil. Çevresel etkiye dair sorular da yanıtsız duruyor."
+   },
+   "n": [
+    {
+     "v": "88.000",
+     "l": "izin verilen en yüksek sayı"
+    }
+   ]
+  },
+  {
+   "id": "20270102-curiosity-record",
+   "t": "space",
+   "src": "Interesting Engineering",
+   "url": "https://interestingengineering.com/space/nasa-curiosity-rover-mars-longevity-record",
+   "d": "2027-01-01",
+   "en": {
+    "t": "Curiosity becomes the longest-working mission on the surface of Mars",
+    "s": "On December 23 the NASA rover reached 5,112 Martian days, one more than Opportunity. It was designed for a two-year mission and has now worked for more than 14 years.",
+    "d": "Curiosity landed in Gale Crater in 2012 to find out whether Mars could once have supported microbial life. It has been climbing Mount Sharp and gained about one kilometre in height by August. Opportunity still holds the distance record with 45.16 km, against about 38 km for Curiosity.",
+    "w": "Long missions let scientists read more of the planet's history layer by layer. The rover runs on heat from plutonium decay, and its power output is slowly falling."
+   },
+   "tr": {
+    "t": "Curiosity, Mars yüzeyinde en uzun çalışan görev oldu",
+    "s": "NASA'nın keşif aracı 23 Aralık'ta 5.112 Mars gününe ulaşıp Opportunity'yi bir gün geçti. İki yıllık görev için tasarlanmıştı, 14 yılı aşkın süredir çalışıyor.",
+    "d": "Curiosity, Mars'ın bir zamanlar mikrobik yaşama uygun olup olmadığını araştırmak için 2012'de Gale Krateri'ne indi. Sharp Dağı'na tırmanıyor ve ağustosa kadar yaklaşık bir kilometre yükseldi. Mesafe rekoru ise hâlâ 45,16 km ile Opportunity'de, Curiosity yaklaşık 38 km yol aldı.",
+    "w": "Uzun görevler, gezegenin geçmişini katman katman okumayı sağlıyor. Araç, plütonyumun bozunmasından çıkan ısıyla çalışıyor ve ürettiği güç yavaş yavaş azalıyor."
+   },
+   "n": [
+    {
+     "v": "5.112",
+     "l": "Mars günü"
+    },
+    {
+     "v": "14+ yıl",
+     "l": "görev süresi"
+    }
+   ]
+  },
+  {
+   "id": "20270102-xuwei-nuclear",
+   "t": "eng",
+   "src": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/construction-of-innovative-chinese-nuclear-project-fully-under-way",
+   "d": "2026-12-30",
+   "en": {
+    "t": "China pairs two reactor types to supply industry with steam",
+    "s": "All three reactors of the Xuwei plant in Jiangsu are now under construction. Two pressurised water reactors and one high-temperature gas-cooled reactor will make steam and electricity.",
+    "d": "First concrete for the second unit was poured on December 27. The two Hualong One units will make steam from purified water, and the gas-cooled reactor will then heat it further for industrial use. CNNC says the first phase will supply 32.5 million tonnes of steam a year to a nearby petrochemical park.",
+    "w": "Industrial heat is hard to produce without burning coal or gas. CNNC expects the plant to avoid 19.6 million tonnes of CO2 a year. These are the company's own targets, and no start-up date was given."
+   },
+   "tr": {
+    "t": "Çin, sanayiye buhar için iki reaktör türünü birleştiriyor",
+    "s": "Jiangsu'daki Xuwei santralinin üç reaktörü de artık inşa hâlinde. İki basınçlı su reaktörü ile bir yüksek sıcaklıklı gaz soğutmalı reaktör birlikte buhar ve elektrik üretecek.",
+    "d": "İkinci ünitenin ilk betonu 27 Aralık'ta döküldü. İki Hualong One ünitesi arıtılmış sudan buhar üretecek, gaz soğutmalı reaktör de bunu sanayide kullanılmak üzere daha da ısıtacak. CNNC'ye göre ilk aşama, yakındaki petrokimya parkına yılda 32,5 milyon ton buhar sağlayacak.",
+    "w": "Sanayinin ihtiyaç duyduğu ısıyı kömür ya da gaz yakmadan üretmek zor. CNNC, santralin yılda 19,6 milyon ton CO2 salımını önleyeceğini söylüyor. Bunlar şirketin kendi hedefleri ve devreye alma tarihi açıklanmadı."
+   },
+   "n": [
+    {
+     "v": "32,5 milyon ton",
+     "l": "yıllık buhar hedefi"
+    },
+    {
+     "v": "19,6 milyon ton",
+     "l": "önlenecek yıllık CO2"
+    }
+   ]
+  },
+  {
+   "id": "20270102-quantum-purity",
+   "t": "eng",
+   "src": "SciTechDaily / MIT",
+   "url": "https://scitechdaily.com/a-30-year-old-idea-could-bring-practical-quantum-computers-much-closer/",
+   "d": "2026-12-31",
+   "en": {
+    "t": "MIT tests a 1990s idea for cleaning up quantum computer errors",
+    "s": "Physicists combined several imperfect copies of the same quantum state into one more accurate state. On IBM processors, accuracy rose by up to about 10 percentage points.",
+    "d": "The method, quantum purity amplification, does not need to know what caused the errors or what the right answer is. The team ran it on two 156-qubit IBM chips, using up to five pairs of qubits. The paper appeared in PRX Quantum.",
+    "w": "Errors are the main obstacle to useful quantum computers. The method would complement existing error correction, not replace it. The tests were small, and the results are preliminary evidence."
+   },
+   "tr": {
+    "t": "MIT, kuantum hatalarını azaltan 1990'lardan kalma fikri denedi",
+    "s": "Fizikçiler aynı kuantum durumunun birkaç kusurlu kopyasını birleştirip daha doğru tek bir durum elde etti. IBM işlemcilerinde doğruluk yaklaşık 10 puana kadar arttı.",
+    "d": "Kuantum saflık yükseltme denen yöntem, hatanın nedenini ya da doğru sonucu bilmeyi gerektirmiyor. Ekip, yöntemi 156 kübitlik iki IBM çipinde en fazla beş kübit çiftiyle denedi. Makale PRX Quantum dergisinde yayımlandı.",
+    "w": "Hatalar, işe yarar kuantum bilgisayarların önündeki en büyük engel. Yöntem mevcut hata düzeltmenin yerini almıyor, onu tamamlıyor. Denemeler küçük ölçekliydi, sonuçlar da ön kanıt niteliğinde."
+   },
+   "n": [
+    {
+     "v": "10 puan",
+     "l": "doğrulukta en yüksek artış"
+    }
+   ]
+  },
+  {
+   "id": "20270102-navy-plasma",
+   "t": "eng",
+   "src": "Interesting Engineering",
+   "url": "https://interestingengineering.com/military/navy-plasma-blasting-submarine-paint",
+   "d": "2027-01-01",
+   "en": {
+    "t": "US Navy strips submarine paint with plasma for the first time on board",
+    "s": "Workers used ionised gas to remove paint from the base beneath a submarine's diesel engine. The manufacturer feared that hand tools would damage the metal.",
+    "d": "Plasma breaks down organic coatings, including many paints, with little risk to the metal underneath. An engineer at the Trident Refit Facility in Bangor said it also avoided vibration and noise concerns. The tool cleans an area about the size of a crayon tip, so it is not meant for large surfaces such as whole tanks.",
+    "w": "Some parts could be treated on board instead of being moved to a workshop. This was a single job, and the Navy did not name the submarine or the system used."
+   },
+   "tr": {
+    "t": "ABD Donanması denizaltı boyasını ilk kez gemide plazmayla söktü",
+    "s": "Ekipler, bir denizaltının dizel motorunun altındaki kaidenin boyasını iyonlaşmış gazla temizledi. Üretici, el aletlerinin metale zarar vermesinden çekiniyordu.",
+    "d": "Plazma, pek çok boya dahil organik kaplamaları alttaki metale çok az riskle parçalıyor. Bangor'daki Trident bakım tesisinden bir mühendis, titreşim ve gürültü sorununun da önüne geçildiğini söyledi. Alet, pastel boya ucu kadar bir alanı temizliyor, yani tankların tamamı gibi geniş yüzeyler için uygun değil.",
+    "w": "Bazı parçalar atölyeye taşınmadan gemide işlenebilir. Bu tek bir uygulamaydı ve Donanma denizaltının adını da kullanılan sistemi de açıklamadı."
+   },
+   "n": []
+  },
+  {
+   "id": "20270102-nimony-6",
+   "t": "code",
+   "src": "Nimony",
+   "url": "https://nimony.org/version_6_0_0.html",
+   "d": "2026-12-29",
+   "en": {
+    "t": "Nimony 6.0, the new generation of the Nim language, is stable",
+    "s": "The first stable Nimony release promises that code compiling with 6.0.0 will keep compiling throughout the 6 line. New versions are planned about every three months.",
+    "d": "Nimony checks generic code where it is declared and can prove at compile time that array indexes are valid. It also generates machine code directly: the authors say one game built 2.7 times faster than through a C compiler. It targets games and real-time embedded systems.",
+    "w": "A stability promise makes the language a safer choice for real projects. The speed figures come from the developers' own examples. They also say some known holes remain and that closing them may trigger warnings."
+   },
+   "tr": {
+    "t": "Nim dilinin yeni nesli Nimony'nin ilk kararlı sürümü çıktı",
+    "s": "Nimony 6.0.0, bu sürümle derlenen kodun 6 serisi boyunca derlenmeye devam edeceğine söz veriyor. Yeni sürümlerin yaklaşık üç ayda bir çıkması planlanıyor.",
+    "d": "Nimony genel (generic) kodu tanımlandığı yerde denetliyor ve dizi erişimlerinin geçerli olduğunu derleme sırasında kanıtlayabiliyor. Makine kodunu doğrudan da üretebiliyor: Geliştiricilere göre bir oyun, C derleyicisi üzerinden gitmeye kıyasla 2,7 kat hızlı derlendi. Dil, oyunları ve gerçek zamanlı gömülü sistemleri hedefliyor.",
+    "w": "Kararlılık sözü, dili gerçek projeler için daha güvenli bir seçenek yapıyor. Hız rakamları geliştiricilerin kendi örneklerinden geliyor. Bilinen bazı açıkların sürdüğünü, bunlar kapatılırken uyarılar çıkabileceğini de belirtiyorlar."
+   },
+   "n": [
+    {
+     "v": "2,7 kat",
+     "l": "derleme hızı artışı (bir oyunda)"
+    }
+   ]
+  },
+  {
+   "id": "20270102-systemd-security",
+   "t": "code",
+   "src": "Phoronix",
+   "url": "https://www.phoronix.com/news/systemd-Security-Model",
+   "d": "2027-01-01",
+   "en": {
+    "t": "systemd spells out what counts as a security vulnerability",
+    "s": "Lennart Poettering has begun a document that explains systemd's security boundaries. It follows a rise in AI-related activity around security reports.",
+    "d": "Memory safety errors and assertion failures are not treated as vulnerabilities by themselves. The same goes for problems in features marked experimental, or those caused by other programs misusing systemd's interfaces. The text is described as a living document that will keep changing.",
+    "w": "systemd runs at the heart of most major Linux distributions, so clear rules help researchers and maintainers focus on real risks. A bug outside the definition can still be a bug worth fixing."
+   },
+   "tr": {
+    "t": "systemd, neyin güvenlik açığı sayılacağını yazıya döktü",
+    "s": "Lennart Poettering, systemd'nin güvenlik sınırlarını açıklayan bir belge hazırlamaya başladı. Adım, güvenlik bildirimlerinde yapay zekâ kaynaklı hareketliliğin arttığı bir dönemde geldi.",
+    "d": "Bellek güvenliği hataları ve program içi denetim (assertion) hataları tek başına güvenlik açığı sayılmıyor. Deneysel olarak işaretlenen özelliklerdeki sorunlar ve başka programların systemd arayüzlerini yanlış kullanmasından doğanlar da öyle. Metin, zamanla güncellenecek yaşayan bir belge olarak tanımlanıyor.",
+    "w": "systemd, büyük Linux dağıtımlarının çoğunun merkezinde çalışıyor. Net kurallar, araştırmacıların ve geliştiricilerin gerçek risklere odaklanmasına yardım ediyor. Tanımın dışında kalan bir hata yine de düzeltilmeye değer olabilir."
+   },
+   "n": []
+  },
+  {
+   "id": "20270102-felix86",
+   "t": "code",
+   "src": "Phoronix",
+   "url": "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
+   "d": "2027-01-01",
+   "en": {
+    "t": "Felix86 runs x86 games on RISC-V at up to 83% of native speed",
+    "s": "Version 27.01 of the open-source emulator runs about twice as fast as the release from a year ago. Its average result is 65% of native performance.",
+    "d": "Felix86 translates x86 instructions into RISC-V instructions while a program is running. The new version adds a shared code cache and fixes for Steam's Big Picture mode and some Ubisoft games. The developers list 200 working games, including Red Dead Redemption.",
+    "w": "Running existing software is a key step for RISC-V computers to become practical. The 83% figure is a best case, and the results come from the developers."
+   },
+   "tr": {
+    "t": "Felix86, x86 oyunlarını RISC-V'de yerel hızın %83'üne taşıdı",
+    "s": "Açık kaynak emülatörün 27.01 sürümü, bir yıl önceki sürümden yaklaşık iki kat hızlı. Ortalama sonuç, yerel performansın %65'i.",
+    "d": "Felix86, x86 komutlarını program çalışırken RISC-V komutlarına çeviriyor. Yeni sürüm ortak bir kod önbelleği ile Steam'in Büyük Resim modu ve bazı Ubisoft oyunları için düzeltmeler getiriyor. Geliştiriciler, Red Dead Redemption dahil 200 oyunun çalıştığını söylüyor.",
+    "w": "Mevcut yazılımları çalıştırabilmek, RISC-V bilgisayarların günlük kullanıma girmesi için önemli bir adım. %83 en iyi durumdaki sonuç ve ölçümler geliştiricilere ait."
+   },
+   "n": [
+    {
+     "v": "%83",
+     "l": "en iyi sonuç, yerel hıza göre"
+    },
+    {
+     "v": "%65",
+     "l": "ortalama sonuç"
+    }
+   ]
+  }
+ ]
+}
